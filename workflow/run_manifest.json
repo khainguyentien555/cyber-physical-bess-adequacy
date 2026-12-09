@@ -1,0 +1,3 @@
+{"active_path":"v3","planner":"src/robust_planner_v3.py","certifier":"src/ac_certify_v3.py",
+ "method":"exact scenario-expanded two-stage robust MILP (NOT CCG)","solver":"CBC/PuLP 3.3.2",
+ "provenance":"SHA-256 of canonical config","archived":["archive/v1","archive/v2"]}

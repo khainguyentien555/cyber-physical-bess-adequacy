@@ -1,0 +1,62 @@
+# Release validation — rc2_py311_ranges_fast
+# date_utc: 2026-12-09T12:05:20Z
+# python: 3.11.18 x86_64 Linux
+# packages: numpy 2.4.6 scipy 1.17.1 pulp 3.3.2 pyyaml 6.0.4 matplotlib 3.11.2 openpyxl 3.1.5 pytest 9.2.0 highspy 1.16.1
+
+$ python python/verify_checksums.py
+CHECKSUM VALIDATION: PASS — 185/185 files verified, 0 unlisted in scope
+[exit 0]
+
+$ python python/validate_repository.py
+[PASS] S1 required files (56/56)
+[PASS] S2 version consistency (v1.0.0)
+[PASS] S3 network-data invariants case33bw.m: 33 buses, 32 branches, connected=True, nonneg loads=True; case69.m: 69 buses, 68 branches, connected=True, nonneg loads=True
+[PASS] S4 reference mirror == canonical artifacts (21 artifacts, generated scenario identical=True)
+[PASS] S5 artifact provenance resolves to workflow/ (21/21 artifacts)
+[PASS] S6 manuscript-anchor table (175 anchors)
+[PASS] S7 workflow references exist 
+[PASS] S8 internal Markdown links 
+[PASS] S9 file-size limits largest: workflow/submission_v2/model/ieee69_boundary_tau10_ready09_trec75.mps (26.5 MiB); above 25 MiB web-upload limit (push with git): ['workflow/submission_v2/model/ieee69_boundary_tau10_ready09_trec75.mps']
+[PASS] S10 no private paths / credentials 
+[PASS] S11 reference/replay separation replay writes only to results/reproduced/ and a temporary copy
+REPOSITORY VALIDATION: PASS (11/11)
+[exit 0]
+
+$ python python/validate_manuscript_anchors.py
+Manuscript-anchor validation (expected = manuscript; observed = results/reference/current)
+========================================================================================
+    7/7    Abstract
+    2/2    Sec. III-C
+   15/15   Sec. III-D
+    3/3    Sec. V-B
+    2/2    Sec. V-B / Fig. 2a
+    4/4    Sec. V-B / Fig. 2b
+    4/4    Sec. V-B / Fig. 2c
+    1/1    Sec. V-B / Table II
+   10/10   Sec. V-C
+   16/16   Sec. V-D
+   35/35   Sec. V-E
+   21/21   Sec. V-F
+   10/10   Sec. V-G
+   13/13   Table II
+   32/32   Table III
+========================================================================================
+MANUSCRIPT ANCHORS: PASS (175/175) — recomputation 0.01 s
+[exit 0]
+
+$ python python/cross_solver_check.py
+  OK   ieee33_base_tau10_ready02: HiGHS Optimal 175.880875508 vs CBC 175.880875105 (|diff| 4.0e-07); 17132 cols x 53924 rows; 0.4 s
+  OK   ieee33_boundary_tau10_ready09_trec60: HiGHS Optimal 175.880875508 vs CBC 175.880875105 (|diff| 4.0e-07); 25646 cols x 80390 rows; 0.7 s
+  OK   ieee69_boundary_tau10_ready09_trec75: HiGHS Optimal 102.536713223 vs CBC 102.536713100 (|diff| 1.2e-07); 54851 cols x 185099 rows; 1.9 s
+CROSS-SOLVER CHECK: PASS — 3/3 exported MILPs agree (HiGHS 1.16.1)
+[exit 0]
+
+$ python -m pytest -q -p no:cacheprovider tests
+...........................                                              [100%]
+27 passed in 6.77s
+[exit 0]
+
+$ python python/verify_checksums.py   # after all replays (protected files untouched)
+CHECKSUM VALIDATION: PASS — 185/185 files verified, 0 unlisted in scope
+[exit 0]
+# OVERALL: PASS

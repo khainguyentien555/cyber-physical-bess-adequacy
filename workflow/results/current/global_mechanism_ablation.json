@@ -1,0 +1,116 @@
+{
+  "IEEE33": {
+    "Trec_min": 30,
+    "s_ready": 0.9,
+    "latency_min": 10,
+    "Gamma": 2,
+    "first_stage": "FREE (full planning problem re-solved per case)",
+    "ablation": {
+      "baseline": {
+        "global_planning_feasible": false,
+        "status": "Infeasible"
+      },
+      "zero_backlog": {
+        "global_planning_feasible": false,
+        "status": "Infeasible"
+      },
+      "voltage_relax_0.10pu": {
+        "global_planning_feasible": false,
+        "status": "Infeasible"
+      },
+      "substation_x10": {
+        "global_planning_feasible": false,
+        "status": "Infeasible"
+      },
+      "recovery_pch_x10": {
+        "global_planning_feasible": false,
+        "status": "Infeasible"
+      },
+      "branch_EVENT_only_x10": {
+        "global_planning_feasible": true,
+        "status": "Optimal",
+        "P": 0.1591,
+        "E": 0.031,
+        "C": 0.1363,
+        "cost": 16.4147,
+        "sites": [
+          17
+        ],
+        "first_stage_exact": {
+          "Pbar": {
+            "17": "0.15914816"
+          },
+          "Ebar": {
+            "17": "0.031023034"
+          },
+          "Cc": {
+            "C1": "0.13627964"
+          }
+        }
+      },
+      "branch_RECOVERY_only_x10": {
+        "global_planning_feasible": true,
+        "status": "Optimal",
+        "P": 2.1563,
+        "E": 0.4203,
+        "C": 1.9994,
+        "cost": 175.8809,
+        "sites": [
+          17,
+          21,
+          24,
+          32
+        ],
+        "first_stage_exact": {
+          "Pbar": {
+            "17": "0.52290045",
+            "21": "0.5230298",
+            "24": "0.40870038",
+            "32": "0.70165491"
+          },
+          "Ebar": {
+            "17": "0.10192991",
+            "21": "0.10195513",
+            "24": "0.079668689",
+            "32": "0.13677484"
+          },
+          "Cc": {
+            "C1": "0.48153636",
+            "C2": "0.48162782",
+            "C3": "0.40870038",
+            "C4": "0.6275765"
+          }
+        }
+      },
+      "branch_BOTH_x10": {
+        "global_planning_feasible": true,
+        "status": "Optimal",
+        "P": 0.1591,
+        "E": 0.031,
+        "C": 0.1363,
+        "cost": 16.4147,
+        "sites": [
+          17
+        ],
+        "first_stage_exact": {
+          "Pbar": {
+            "17": "0.15914816"
+          },
+          "Ebar": {
+            "17": "0.031023034"
+          },
+          "Cc": {
+            "C1": "0.13627964"
+          }
+        }
+      }
+    }
+  },
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_global_mechanism_ablation.py",
+    "generator_sha256": "db97acb06d2a3aa3",
+    "generated_at": "2026-09-09T01:29:20.689953+00:00"
+  }
+}

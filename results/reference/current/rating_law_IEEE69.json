@@ -1,0 +1,206 @@
+{
+  "feeder": "IEEE69",
+  "rows": {
+    "1.000": {
+      "multiplier": 1.0,
+      "global_boundary_min": 75,
+      "grid_tests": [
+        [
+          65,
+          false
+        ],
+        [
+          70,
+          false
+        ],
+        [
+          75,
+          true
+        ],
+        [
+          95,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          70,
+          0.96709179
+        ],
+        [
+          75,
+          1.0361698
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.013815601999999982,
+      "intercept": -3.499999987610636e-07,
+      "T_star_continuous_min": 72.381959903014,
+      "E_boundary_MWh": 0.23697,
+      "P_boundary_MW": 1.21564,
+      "wall_s": 102.9
+    },
+    "1.100": {
+      "multiplier": 1.1,
+      "global_boundary_min": 55,
+      "grid_tests": [
+        [
+          45,
+          false
+        ],
+        [
+          50,
+          false
+        ],
+        [
+          55,
+          true
+        ],
+        [
+          75,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          50,
+          0.95529848
+        ],
+        [
+          55,
+          1.0508283
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.01910596400000002,
+      "intercept": 2.7999999896444194e-07,
+      "T_star_continuous_min": 52.33966315439514,
+      "E_boundary_MWh": 0.21812,
+      "P_boundary_MW": 1.11895,
+      "wall_s": 75.8
+    },
+    "0.900": {
+      "multiplier": 0.9,
+      "global_boundary_min": 110,
+      "grid_tests": [
+        [
+          105,
+          false
+        ],
+        [
+          110,
+          true
+        ],
+        [
+          120,
+          true
+        ],
+        [
+          130,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          105,
+          0.96177715
+        ],
+        [
+          110,
+          1.0075761
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.009159790000000024,
+      "intercept": -8.000000024654952e-07,
+      "T_star_continuous_min": 109.17289588516766,
+      "E_boundary_MWh": 0.25581,
+      "P_boundary_MW": 1.31232,
+      "wall_s": 196.6
+    },
+    "1.200": {
+      "multiplier": 1.2,
+      "global_boundary_min": 40,
+      "grid_tests": [
+        [
+          35,
+          false
+        ],
+        [
+          40,
+          true
+        ],
+        [
+          55,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          35,
+          0.88095408
+        ],
+        [
+          40,
+          1.0068047
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.025170124000000006,
+      "intercept": -2.600000001962144e-07,
+      "T_star_continuous_min": 39.72965170930425,
+      "E_boundary_MWh": 0.19927,
+      "P_boundary_MW": 1.02226,
+      "wall_s": 53.0
+    },
+    "1.300": {
+      "multiplier": 1.3,
+      "global_boundary_min": 35,
+      "grid_tests": [
+        [
+          30,
+          false
+        ],
+        [
+          35,
+          true
+        ],
+        [
+          40,
+          true
+        ],
+        [
+          45,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          25,
+          0.80477977
+        ],
+        [
+          30,
+          0.96573573
+        ]
+      ],
+      "censored_at_ceiling_min": [
+        35
+      ],
+      "slope_per_min": 0.032191192,
+      "intercept": -3.0000000039720476e-08,
+      "T_star_continuous_min": 31.06439892005242,
+      "E_boundary_MWh": 0.18042,
+      "P_boundary_MW": 0.92557,
+      "wall_s": 62.7
+    }
+  },
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "certificate_module_sha256": "878cce849c8ad81a",
+    "generator_script": "src/run_rating_law.py",
+    "generator_sha256": "252ce72c39a201a1",
+    "generated_at": "2026-09-23T03:16:05.159076+00:00"
+  }
+}

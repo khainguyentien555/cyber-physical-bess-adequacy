@@ -1,0 +1,404 @@
+{
+  "IEEE33": {
+    "latency_0min": {
+      "feasible": true,
+      "cost": 15.9955,
+      "P": 0,
+      "E": 0,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9341,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_5min": {
+      "feasible": true,
+      "cost": 170.6268,
+      "P": 2.156,
+      "E": 0.21,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_10min": {
+      "feasible": true,
+      "cost": 175.8809,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_15min": {
+      "feasible": true,
+      "cost": 180.2883,
+      "P": 2.156,
+      "E": 0.989,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9315,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_20min": {
+      "feasible": true,
+      "cost": 181.5947,
+      "P": 2.156,
+      "E": 1.289,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9326,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_25min": {
+      "feasible": true,
+      "cost": 181.5947,
+      "P": 2.156,
+      "E": 1.289,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9326,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.2": {
+      "feasible": true,
+      "cost": 175.8809,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.5": {
+      "feasible": true,
+      "cost": 176.1763,
+      "P": 2.156,
+      "E": 0.432,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.8": {
+      "feasible": true,
+      "cost": 197.7646,
+      "P": 2.156,
+      "E": 1.296,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.9": {
+      "feasible": false,
+      "status": "Infeasible"
+    },
+    "archB_latency_10min": {
+      "feasible": true,
+      "cost": 175.8809,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9338,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "recovery_15min_ready0.8": {
+      "feasible": true,
+      "cost": 220.8887,
+      "P": 2.156,
+      "E": 2.221,
+      "ac_checked_points": 99,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9326,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "recovery_30min_ready0.8": {
+      "feasible": true,
+      "cost": 197.7646,
+      "P": 2.156,
+      "E": 1.296,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "recovery_60min_ready0.8": {
+      "feasible": true,
+      "cost": 175.8809,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 198,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "recovery_120min_ready0.8": {
+      "feasible": true,
+      "cost": 175.8809,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 330,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "event_15min_nonmonotonic": {
+      "feasible": true,
+      "cost": 165.1395,
+      "P": 2.156,
+      "E": 0.631,
+      "ac_checked_points": 99,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9326,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "branch_alpha_1.2": {
+      "feasible": true,
+      "cost": 228.7359,
+      "E": 0.609,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9452,
+      "max_branchS_over": 0.0
+    },
+    "branch_alpha_1.6": {
+      "feasible": true,
+      "cost": 175.8972,
+      "E": 0.42,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0
+    },
+    "branch_alpha_2.0": {
+      "feasible": true,
+      "cost": 130.3118,
+      "E": 0.296,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9197,
+      "max_branchS_over": 0.0
+    },
+    "cost_cheap_curt": {
+      "feasible": true,
+      "cost": 167.8831,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "cost_expensive_curt": {
+      "feasible": true,
+      "cost": 181.5947,
+      "P": 2.156,
+      "E": 1.289,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9326,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "cost_cheap_bess": {
+      "feasible": true,
+      "cost": 100.7974,
+      "P": 2.156,
+      "E": 1.289,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9326,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "cost_expensive_bess": {
+      "feasible": true,
+      "cost": 315.7662,
+      "P": 2.156,
+      "E": 0.42,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9335,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "oos_replay_Gamma3": {
+      "feasible": true,
+      "ac_checked_points": 180,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9308
+    },
+    "oos_replay_Gamma4": {
+      "feasible": true,
+      "ac_checked_points": 192,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9307
+    }
+  },
+  "IEEE69": {
+    "latency_0min": {
+      "feasible": true,
+      "cost": 8.6744,
+      "P": 0,
+      "E": 0,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_5min": {
+      "feasible": true,
+      "cost": 99.5746,
+      "P": 1.216,
+      "E": 0.118,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_10min": {
+      "feasible": true,
+      "cost": 102.5367,
+      "P": 1.216,
+      "E": 0.237,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_15min": {
+      "feasible": true,
+      "cost": 105.2331,
+      "P": 1.216,
+      "E": 0.468,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9161,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_20min": {
+      "feasible": true,
+      "cost": 106.712,
+      "P": 1.216,
+      "E": 0.751,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9176,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "latency_25min": {
+      "feasible": true,
+      "cost": 106.712,
+      "P": 1.216,
+      "E": 0.751,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9176,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.2": {
+      "feasible": true,
+      "cost": 102.5367,
+      "P": 1.216,
+      "E": 0.237,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.5": {
+      "feasible": true,
+      "cost": 103.1383,
+      "P": 1.216,
+      "E": 0.261,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.8": {
+      "feasible": true,
+      "cost": 121.395,
+      "P": 1.216,
+      "E": 0.991,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    },
+    "readiness_0.9": {
+      "feasible": false,
+      "status": "Infeasible"
+    },
+    "archB_latency_10min": {
+      "feasible": true,
+      "cost": 102.5367,
+      "P": 1.216,
+      "E": 0.237,
+      "ac_checked_points": 132,
+      "hard_violations": 0,
+      "worst_Vmin": 0.9168,
+      "max_branchS_over": 0.0,
+      "nonconverged": 0
+    }
+  },
+  "_summary": {
+    "total_operating_points_checked": 4794,
+    "total_hard_violations": 0,
+    "tolerance": "Vmin/Vmax 1e-3 pu; branch & substation S 1e-3 relative",
+    "ac_planning_margin": 0.99
+  },
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_ac_resumable.py",
+    "generator_sha256": "b6acee58cb1a65fe",
+    "source_signature": {
+      "src/run_ac_resumable.py": "b6acee58cb1a65fe",
+      "src/run_full_ac_battery.py": "4576bcae5e6dff41",
+      "src/resumable.py": "5d01d061e01b9b02",
+      "src/robust_planner_v3.py": "c8b4934171977d92",
+      "src/recovery_certificate.py": "878cce849c8ad81a",
+      "src/scenario.py": "d1497e1825b55830",
+      "src/network_loader.py": "ae04006c5b46e37f",
+      "src/ac_powerflow.py": "f08febbd0de2ac0d",
+      "src/ac_certify_v3.py": "a3353726c1083483",
+      "src/build_scenario.py": "8ec8f93c55f02c79",
+      "config/config.yml": "241e0634647110b5",
+      "config/cost_model.yml": "3f77894c7d008789"
+    },
+    "execution": {
+      "mode": "resumable checkpointed",
+      "tasks": 36,
+      "invocations": 1
+    },
+    "generated_at": "2026-09-23T16:39:14.468953+00:00"
+  }
+}

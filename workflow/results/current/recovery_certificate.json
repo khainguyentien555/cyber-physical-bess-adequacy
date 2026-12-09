@@ -1,0 +1,744 @@
+{
+  "IEEE33": {
+    "reference_plan_hash": "e3a9cbc6b6cce2a2",
+    "reference_plan": {
+      "y": {
+        "17": 1,
+        "21": 1,
+        "24": 1,
+        "32": 1
+      },
+      "Pbar": {
+        "17": 0.52290045,
+        "21": 0.5230298,
+        "24": 0.40870038,
+        "32": 0.70165491
+      },
+      "Ebar": {
+        "17": 0.10192991,
+        "21": 0.10195513,
+        "24": 0.079668689,
+        "32": 0.13677484
+      },
+      "Cc": {
+        "C1": 0.48153636,
+        "C2": 0.48162782,
+        "C3": 0.40870038,
+        "C4": 0.6275765
+      }
+    },
+    "reference_plan_design_Trec_min": 60,
+    "s_ready": 0.9,
+    "latency_min": 10,
+    "Gamma": 2,
+    "n_scenarios": 11,
+    "grid_resolution_min": 5,
+    "sweep": [
+      {
+        "Trec_min": 30,
+        "worst_lambda": 0.517161,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C4',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 0.661541,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 0.660904,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 0.517161,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 0.660904,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 0.661541,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.517161,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 0.660904,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 0.517161,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 0.517161,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 40,
+        "worst_lambda": 0.689548,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C4',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 0.882055,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 0.881205,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 0.689548,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 0.881205,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 0.882055,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.689548,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 0.881205,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 0.689548,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 0.689548,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 45,
+        "worst_lambda": 0.775742,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C4',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 0.992311,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 0.991356,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 0.775742,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 0.991356,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 0.992311,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.775742,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 0.991356,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 0.775742,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 0.775742,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 50,
+        "worst_lambda": 0.861935,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C4',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 1.102568,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.101506,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 0.861935,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 1.101506,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 1.102568,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.861935,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.101506,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 0.861935,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 0.861935,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 55,
+        "worst_lambda": 0.948129,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C4',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 0.948129,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.948129,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 0.948129,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 0.948129,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 60,
+        "worst_lambda": 1.034322,
+        "certificate_feasible": true,
+        "fixed_plan_recourse_feasible": true,
+        "agree": true,
+        "worst_scenario": "('C4',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 1.034322,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 1.034322,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 1.034322,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 1.034322,
+            "status": "Optimal"
+          }
+        }
+      }
+    ],
+    "fixed_plan_boundary_min": 60,
+    "ablation": {
+      "baseline": {
+        "worst_lambda": 0.517161,
+        "crosses_one": false,
+        "worst_scenario": "('C4',)"
+      },
+      "zero_backlog": {
+        "worst_lambda": 0.517161,
+        "crosses_one": false,
+        "worst_scenario": "('C4',)"
+      },
+      "voltage_relax_0.10pu": {
+        "worst_lambda": 0.517161,
+        "crosses_one": false,
+        "worst_scenario": "('C4',)"
+      },
+      "substation_x10": {
+        "worst_lambda": 0.517161,
+        "crosses_one": false,
+        "worst_scenario": "('C4',)"
+      },
+      "recovery_pch_x10": {
+        "worst_lambda": 0.517161,
+        "crosses_one": false,
+        "worst_scenario": "('C4',)"
+      },
+      "branch_EVENT_only_x10": {
+        "worst_lambda": 1.111111,
+        "crosses_one": true,
+        "worst_scenario": "()"
+      },
+      "branch_RECOVERY_only_x10": {
+        "worst_lambda": 1.111111,
+        "crosses_one": true,
+        "worst_scenario": "()"
+      },
+      "branch_BOTH_x10": {
+        "worst_lambda": 1.111111,
+        "crosses_one": true,
+        "worst_scenario": "()"
+      }
+    },
+    "ablation_note": "Phase-isolated, fixed reference portfolio. Both event-only and recovery-only branch relaxation cross lambda = 1."
+  },
+  "IEEE69": {
+    "reference_plan_hash": "52e9f39e28c4105e",
+    "reference_plan": {
+      "y": {
+        "26": 1,
+        "45": 1,
+        "60": 0,
+        "64": 1
+      },
+      "Pbar": {
+        "26": 0.3888656,
+        "45": 0.37073537,
+        "64": 0.4560343
+      },
+      "Ebar": {
+        "26": 0.075802261,
+        "45": 0.072268104,
+        "64": 0.088895575
+      },
+      "Cc": {
+        "C1": 0.34807191,
+        "C2": 0.33110697,
+        "C4": 0.40512717
+      }
+    },
+    "reference_plan_design_Trec_min": 120,
+    "s_ready": 0.9,
+    "latency_min": 10,
+    "Gamma": 2,
+    "n_scenarios": 11,
+    "grid_resolution_min": 5,
+    "sweep": [
+      {
+        "Trec_min": 60,
+        "worst_lambda": 0.828936,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C1',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 0.828936,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 0.828936,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 0.828936,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.828936,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 65,
+        "worst_lambda": 0.898014,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C1',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 0.898014,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 0.898014,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 0.898014,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.898014,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 70,
+        "worst_lambda": 0.967092,
+        "certificate_feasible": false,
+        "fixed_plan_recourse_feasible": false,
+        "agree": true,
+        "worst_scenario": "('C1',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 0.967092,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 0.967092,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 0.967092,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 0.967092,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 75,
+        "worst_lambda": 1.03617,
+        "certificate_feasible": true,
+        "fixed_plan_recourse_feasible": true,
+        "agree": true,
+        "worst_scenario": "('C1',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 1.03617,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 1.03617,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 1.03617,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 1.03617,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          }
+        }
+      },
+      {
+        "Trec_min": 80,
+        "worst_lambda": 1.105248,
+        "certificate_feasible": true,
+        "fixed_plan_recourse_feasible": true,
+        "agree": true,
+        "worst_scenario": "('C1',)",
+        "per_scenario": {
+          "()": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1',)": {
+            "lambda": 1.105248,
+            "status": "Optimal"
+          },
+          "('C2',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C4',)": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C1', 'C2')": {
+            "lambda": 1.105248,
+            "status": "Optimal"
+          },
+          "('C1', 'C3')": {
+            "lambda": 1.105248,
+            "status": "Optimal"
+          },
+          "('C1', 'C4')": {
+            "lambda": 1.105248,
+            "status": "Optimal"
+          },
+          "('C2', 'C3')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C2', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          },
+          "('C3', 'C4')": {
+            "lambda": 1.111111,
+            "status": "Optimal"
+          }
+        }
+      }
+    ],
+    "fixed_plan_boundary_min": 75
+  },
+  "_implementation": {
+    "certificate_module": "src/recovery_certificate.py",
+    "certificate_module_sha256": "878cce849c8ad81a",
+    "semantics": "joint fixed-plan event+recovery lambda certificate"
+  },
+  "_scope": "lambda* >= 1 <=> the fixed-plan, fixed-scenario joint event+recovery recourse is feasible. Not global investment feasibility (see global_recovery_sweep.json), not plan optimality, not a universal threshold. Boundaries are min{T : feasible}.",
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_recovery_certificate_resumable.py",
+    "generator_sha256": "30c12c24f9c94e10",
+    "source_signature": {
+      "src/run_recovery_certificate_resumable.py": "30c12c24f9c94e10",
+      "src/run_recovery_certificate.py": "d03cd1ca76330cc7",
+      "src/resumable.py": "5d01d061e01b9b02",
+      "src/robust_planner_v3.py": "c8b4934171977d92",
+      "src/recovery_certificate.py": "878cce849c8ad81a",
+      "src/scenario.py": "d1497e1825b55830",
+      "src/network_loader.py": "ae04006c5b46e37f",
+      "src/ac_powerflow.py": "f08febbd0de2ac0d",
+      "src/ac_certify_v3.py": "a3353726c1083483",
+      "src/build_scenario.py": "8ec8f93c55f02c79",
+      "config/config.yml": "241e0634647110b5",
+      "config/cost_model.yml": "3f77894c7d008789"
+    },
+    "execution": {
+      "mode": "resumable checkpointed",
+      "tasks": 21,
+      "invocations": 3
+    },
+    "generated_at": "2026-09-23T16:34:05.661237+00:00"
+  }
+}

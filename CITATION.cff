@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: >-
+  If you use this reproducibility package, please cite the associated research
+  article (preferred citation below) and the specific package version you used.
+  The article is currently under review; bibliographic details will be completed
+  after acceptance. Code: MIT; data, results and documentation: CC BY 4.0
+  (see LICENSE_NOTICE.md).
+type: software
+title: "Cyber-Physical BESS Adequacy of EV Fast-Charging Feeders under Control Latency and Readiness Requirements — Reproducibility Package"
+abstract: >-
+  Code, network data, configuration, frozen numerical artifacts, exported
+  planning MILPs, figure-generation scripts and validation tooling for a
+  two-stage robust planning model that sizes site-specific battery power and
+  energy for EV fast-charging feeders under bounded control-layer deviations,
+  a finite corrective-control latency and a post-event readiness requirement,
+  together with a joint event-recovery certificate, an independent replay of
+  16 constraint families and nonlinear AC power-flow verification on the
+  IEEE 33-bus and IEEE 69-bus feeders.
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: "Nguyen"
+    given-names: "Tien-Khai"
+    affiliation: "Ho Chi Minh City University of Technology and Engineering"
+repository-code: "https://github.com/khainguyentien555/cyber-physical-bess-adequacy"
+url: "https://github.com/khainguyentien555/cyber-physical-bess-adequacy"
+keywords:
+  - battery energy storage adequacy
+  - corrective control latency
+  - cyber-physical resilience
+  - EV fast charging
+  - post-event readiness
+  - robust distribution planning
+  - reproducibility
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Cyber-Physical Resilience Planning of EV Fast Charging Feeders with Distributed BESS Adequacy under Control Latency and Readiness Requirements"
+  authors:
+    - family-names: "Nguyen"
+      given-names: "Tien-Khai"
+      affiliation: "Ho Chi Minh City University of Technology and Engineering"
+    - family-names: "Le"
+      given-names: "Trong-Nghia"
+      affiliation: "Ho Chi Minh City University of Technology and Engineering"
+    - family-names: "Papari"
+      given-names: "Behnaz"
+      affiliation: "Clemson University"
+    - family-names: "Le"
+      given-names: "Thi-Minh-Chau"
+      affiliation: "Hanoi University of Science and Technology"
+    - family-names: "Nguyen"
+      given-names: "Hoang-Minh-Vu"
+      affiliation: "University of Architecture Ho Chi Minh City"
+    - family-names: "Truong"
+      given-names: "Viet-Anh"
+      affiliation: "Ho Chi Minh City University of Technology and Engineering"
+  journal: "IEEE Transactions on Smart Grid"

@@ -1,0 +1,43 @@
+name: Generate checksum manifest (maintenance)
+
+# Deliberate maintenance operation, manual trigger only. It never commits: the
+# regenerated manifest and inventory are uploaded as an artifact so the author
+# can review the differences before committing them. Never run this to make a
+# failing integrity check pass — first establish why a canonical file changed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Documented reason for regenerating the manifest (also record it in CHANGELOG.md)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Regenerate manifest into a review directory
+        env:
+          REASON: ${{ inputs.reason }}
+        run: |
+          echo "Reason: $REASON"
+          python python/generate_checksums.py --output-dir regenerated-checksums
+          diff -u checksums/REFERENCE_SHA256SUMS.txt regenerated-checksums/REFERENCE_SHA256SUMS.txt || true
+      - name: Upload for review
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: regenerated-checksums
+          path: regenerated-checksums/
+          retention-days: 14

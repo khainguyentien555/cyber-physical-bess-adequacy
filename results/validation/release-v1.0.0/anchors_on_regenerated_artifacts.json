@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "passed": 174,
+  "evaluated": 174,
+  "total": 175,
+  "artifacts": "regenerated set (results/reproduced/workspace/results/current equivalent)",
+  "failed": [],
+  "skipped": [
+    "A139"
+  ]
+}

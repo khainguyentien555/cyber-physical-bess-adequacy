@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "rtol": 1e-06,
+  "cases": [
+    {
+      "case": "ieee33_base_tau10_ready02",
+      "highs_status": "Optimal",
+      "highs_objective": 175.88087550828334,
+      "cbc_objective": 175.880875105,
+      "abs_difference": 4.032833373912581e-07,
+      "columns": 17132,
+      "rows": 53924,
+      "checks": {
+        "size": true,
+        "status": true,
+        "objective": true
+      },
+      "passed": true,
+      "seconds": 0.42
+    },
+    {
+      "case": "ieee33_boundary_tau10_ready09_trec60",
+      "highs_status": "Optimal",
+      "highs_objective": 175.88087550828334,
+      "cbc_objective": 175.880875105,
+      "abs_difference": 4.032833373912581e-07,
+      "columns": 25646,
+      "rows": 80390,
+      "checks": {
+        "size": true,
+        "status": true,
+        "objective": true
+      },
+      "passed": true,
+      "seconds": 0.62
+    },
+    {
+      "case": "ieee69_boundary_tau10_ready09_trec75",
+      "highs_status": "Optimal",
+      "highs_objective": 102.53671322331327,
+      "cbc_objective": 102.5367131,
+      "abs_difference": 1.2331327070569387e-07,
+      "columns": 54851,
+      "rows": 185099,
+      "checks": {
+        "size": true,
+        "status": true,
+        "objective": true
+      },
+      "passed": true,
+      "seconds": 1.46
+    }
+  ]
+}

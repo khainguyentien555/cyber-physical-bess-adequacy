@@ -1,0 +1,129 @@
+# Release validation — rc2_py312_full
+# date_utc: 2026-12-09T12:05:07Z
+# python: 3.12.3 x86_64 Linux
+# packages: numpy 2.5.5 scipy 1.18.1 pulp 3.3.2 pyyaml 6.0.4 matplotlib 3.11.2 openpyxl 3.1.5 pytest 9.2.0 highspy 1.16.1
+
+$ python python/verify_checksums.py
+CHECKSUM VALIDATION: PASS — 185/185 files verified, 0 unlisted in scope
+[exit 0]
+
+$ python python/validate_repository.py
+[PASS] S1 required files (56/56)
+[PASS] S2 version consistency (v1.0.0)
+[PASS] S3 network-data invariants case33bw.m: 33 buses, 32 branches, connected=True, nonneg loads=True; case69.m: 69 buses, 68 branches, connected=True, nonneg loads=True
+[PASS] S4 reference mirror == canonical artifacts (21 artifacts, generated scenario identical=True)
+[PASS] S5 artifact provenance resolves to workflow/ (21/21 artifacts)
+[PASS] S6 manuscript-anchor table (175 anchors)
+[PASS] S7 workflow references exist 
+[PASS] S8 internal Markdown links 
+[PASS] S9 file-size limits largest: workflow/submission_v2/model/ieee69_boundary_tau10_ready09_trec75.mps (26.5 MiB); above 25 MiB web-upload limit (push with git): ['workflow/submission_v2/model/ieee69_boundary_tau10_ready09_trec75.mps']
+[PASS] S10 no private paths / credentials 
+[PASS] S11 reference/replay separation replay writes only to results/reproduced/ and a temporary copy
+REPOSITORY VALIDATION: PASS (11/11)
+[exit 0]
+
+$ python python/validate_manuscript_anchors.py
+Manuscript-anchor validation (expected = manuscript; observed = results/reference/current)
+========================================================================================
+    7/7    Abstract
+    2/2    Sec. III-C
+   15/15   Sec. III-D
+    3/3    Sec. V-B
+    2/2    Sec. V-B / Fig. 2a
+    4/4    Sec. V-B / Fig. 2b
+    4/4    Sec. V-B / Fig. 2c
+    1/1    Sec. V-B / Table II
+   10/10   Sec. V-C
+   16/16   Sec. V-D
+   35/35   Sec. V-E
+   21/21   Sec. V-F
+   10/10   Sec. V-G
+   13/13   Table II
+   32/32   Table III
+========================================================================================
+MANUSCRIPT ANCHORS: PASS (175/175) — recomputation 0.01 s
+[exit 0]
+
+$ python python/cross_solver_check.py
+  OK   ieee33_base_tau10_ready02: HiGHS Optimal 175.880875508 vs CBC 175.880875105 (|diff| 4.0e-07); 17132 cols x 53924 rows; 0.4 s
+  OK   ieee33_boundary_tau10_ready09_trec60: HiGHS Optimal 175.880875508 vs CBC 175.880875105 (|diff| 4.0e-07); 25646 cols x 80390 rows; 0.6 s
+  OK   ieee69_boundary_tau10_ready09_trec75: HiGHS Optimal 102.536713223 vs CBC 102.536713100 (|diff| 1.2e-07); 54851 cols x 185099 rows; 1.5 s
+CROSS-SOLVER CHECK: PASS — 3/3 exported MILPs agree (HiGHS 1.16.1)
+[exit 0]
+
+$ python -m pytest -q -p no:cacheprovider tests
+...........................                                              [100%]
+27 passed in 6.22s
+[exit 0]
+
+$ python python/run_canonical_suite.py
+$ (in a copy of workflow/) -m pytest -q -p no:cacheprovider -rfE --deselect tests/test_docs_and_discovery.py::test --junitxml=/tmp/canonical_suite_1onjdz6h/junit.xml
+.................................                                        [100%]
+=============================== warnings summary ===============================
+tests/test_backlog_positive_recovery.py: 17132 warnings
+tests/test_exact_plan_persistence.py: 172860 warnings
+tests/test_gamma_consistency.py: 155728 warnings
+tests/test_gate3_branch_rating.py: 102792 warnings
+tests/test_gate3_readiness_ratio_range.py: 68528 warnings
+tests/test_gate4_recovery_sensitivity.py: 115974 warnings
+tests/test_gate5_allbus_decisive.py: 86240 warnings
+tests/test_gate5_distributed_necessity.py: 66068 warnings
+tests/test_gate9_cost_invariance.py: 68528 warnings
+tests/test_generator_reproduces_artifact.py: 275614 warnings
+tests/test_lexicographic_optimality.py: 51396 warnings
+tests/test_pmax_emax_nonbinding.py: 68528 warnings
+tests/test_propositions.py: 359772 warnings
+tests/test_recovery_certificate.py: 216935 warnings
+tests/test_scalability_binary_count.py: 17132 warnings
+tests/test_trec_ready_and_event_duration.py: 72785 warnings
+tests/test_v3_recovery.py: 85660 warnings
+  /tmp/env6/lib/python3.12/site-packages/pulp/pulp.py:318: DeprecationWarning: Constructing LpVariable(name, ...) directly is deprecated; in PuLP 4.0 use prob.add_variable(name, lowBound, upBound, cat=...). Variables are then attached to the model when created.
+    _v4_deprecation(msg, stacklevel=2)
+
+tests/test_backlog_positive_recovery.py: 1 warning
+tests/test_exact_plan_persistence.py: 9 warnings
+tests/test_gamma_consistency.py: 8 warnings
+tests/test_gate3_branch_rating.py: 6 warnings
+tests/test_gate3_readiness_ratio_range.py: 4 warnings
+tests/test_gate4_recovery_sensitivity.py: 6 warnings
+tests/test_gate5_allbus_decisive.py: 2 warnings
+tests/test_gate5_distributed_necessity.py: 4 warnings
+tests/test_gate9_cost_invariance.py: 4 warnings
+tests/test_generator_reproduces_artifact.py: 114 warnings
+tests/test_lexicographic_optimality.py: 3 warnings
+tests/test_pmax_emax_nonbinding.py: 4 warnings
+tests/test_propositions.py: 21 warnings
+tests/test_recovery_certificate.py: 92 warnings
+tests/test_trec_ready_and_event_duration.py: 4 warnings
+tests/test_v3_recovery.py: 5 warnings
+  /tmp/env6/lib/python3.12/site-packages/pulp/apis/coin_api.py:70: DeprecationWarning: PULP_CBC_CMD is deprecated and will be removed in PuLP 4.0. Install CBC with `pip install pulp[cbc]` and use COIN_CMD instead.
+    v4_deprecation(PULP_CBC_CMD_DEPRECATION_MSG, stacklevel=stacklevel)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+33 passed, 1 deselected, 2001959 warnings in 505.11s (0:08:25)
+Known discrepancy D1 (tests/test_docs_and_discovery.py): OK — fails exactly as registered (FREEZE.md wording only)
+CANONICAL SUITE: PASS — pytest exit 0; 33 tests run, 0 failed; 1 deselected (D1); 526 s
+[exit 0]
+
+$ python python/regenerate_figures.py
+  OK   fig1_framework.py -> fig1_framework.pdf, fig1_framework.png, fig1_framework.svg
+  OK   fig2_spatial.py -> fig2_spatial.pdf, fig2_spatial.png, fig2_spatial.svg
+  OK   fig3_latency.py -> fig3_latency.pdf, fig3_latency.png, fig3_latency.svg
+  OK   fig4_recovery.py -> fig4_recovery.pdf, fig4_recovery.png, fig4_recovery.svg
+  OK   fig5_mechanism.py -> fig5_mechanism.pdf, fig5_mechanism.png, fig5_mechanism.svg
+  OK   build_workbook.py -> 14 sheets, 1355 cells identical
+FIGURE/WORKBOOK REGENERATION: PASS — outputs in results/reproduced/figures/
+[exit 0]
+
+$ python python/full_regeneration.py --steps scenario,lambda_curve_IEEE33
+[done] scenario: 1 invocation(s), 0.5 s
+[done] lambda_curve_IEEE33: 1 invocation(s), 61.9 s
+  MATCH            generated_scenario.json  (byte-for-byte)
+  MATCH            lambda_curve_IEEE33.json  (19 numbers, max |diff| 0.00e+00)
+ARTIFACT COMPARISON: PASS — 1/1 artifacts match (0 via a registered difference; atol=1e-06, rtol=1e-06; volatile timing fields ignored)
+[exit 0]
+
+$ python python/verify_checksums.py   # after all replays (protected files untouched)
+CHECKSUM VALIDATION: PASS — 185/185 files verified, 0 unlisted in scope
+[exit 0]
+# OVERALL: PASS

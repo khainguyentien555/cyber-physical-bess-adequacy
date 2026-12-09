@@ -1,0 +1,4463 @@
+{
+  "IEEE33": {
+    "semantics": "scenario-dependent recourse: a bus is viable iff EVERY subset admits SOME feasible injection",
+    "n_buses_tested": 32,
+    "n_subsets": 6,
+    "injection_range_MW": [
+      0.0,
+      50.0
+    ],
+    "method": "coarse scan (0.5/2.0 MW) + adaptive ternary refinement to 1e-4 MW",
+    "viable_single_site_buses": [],
+    "any_single_bus_viable": false,
+    "least_violating_bus": "32",
+    "least_violating_bus_margin": 1.171157,
+    "least_violating_bus_binding": "branch16",
+    "per_bus": {
+      "1": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171172,
+            "best_injection_MW": 23.267,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171256,
+            "best_injection_MW": 23.4529,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.47956,
+            "best_injection_MW": 26.1039,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169461,
+            "best_injection_MW": 23.3147,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479332,
+            "best_injection_MW": 25.959,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479387,
+            "best_injection_MW": 26.1463,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.47956,
+        "worst_binding_constraint": "branch31"
+      },
+      "2": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169543,
+            "best_injection_MW": 21.2628,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169544,
+            "best_injection_MW": 22.0168,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478272,
+            "best_injection_MW": 24.6287,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.16949,
+            "best_injection_MW": 21.336,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478149,
+            "best_injection_MW": 23.9336,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.47815,
+            "best_injection_MW": 24.69,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.478272,
+        "worst_binding_constraint": "branch31"
+      },
+      "3": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169556,
+            "best_injection_MW": 14.7715,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169384,
+            "best_injection_MW": 14.7725,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478089,
+            "best_injection_MW": 17.2921,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169563,
+            "best_injection_MW": 14.1018,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.477994,
+            "best_injection_MW": 16.6125,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478031,
+            "best_injection_MW": 16.615,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.478089,
+        "worst_binding_constraint": "branch31"
+      },
+      "4": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169565,
+            "best_injection_MW": 14.0129,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168823,
+            "best_injection_MW": 14.0108,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.47766,
+            "best_injection_MW": 16.4206,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169573,
+            "best_injection_MW": 13.3559,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.477597,
+            "best_injection_MW": 15.7577,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.477631,
+            "best_injection_MW": 15.7598,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.47766,
+        "worst_binding_constraint": "branch31"
+      },
+      "5": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169573,
+            "best_injection_MW": 13.7488,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.167756,
+            "best_injection_MW": 13.7414,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.476863,
+            "best_injection_MW": 16.1248,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169581,
+            "best_injection_MW": 13.1188,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.476848,
+            "best_injection_MW": 15.4941,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.476875,
+            "best_injection_MW": 15.4966,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.476875,
+        "worst_binding_constraint": "branch31"
+      },
+      "6": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169638,
+            "best_injection_MW": 6.6617,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169166,
+            "best_injection_MW": 6.6611,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478116,
+            "best_injection_MW": 7.3545,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169646,
+            "best_injection_MW": 6.0149,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478095,
+            "best_injection_MW": 6.7045,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478135,
+            "best_injection_MW": 6.7048,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478135,
+        "worst_binding_constraint": "branch31"
+      },
+      "7": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169648,
+            "best_injection_MW": 5.7098,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168935,
+            "best_injection_MW": 5.7091,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478323,
+            "best_injection_MW": 6.3032,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169656,
+            "best_injection_MW": 5.0699,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478302,
+            "best_injection_MW": 5.6599,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478344,
+            "best_injection_MW": 5.6604,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478344,
+        "worst_binding_constraint": "branch31"
+      },
+      "8": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169658,
+            "best_injection_MW": 4.6973,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168728,
+            "best_injection_MW": 4.6964,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478557,
+            "best_injection_MW": 5.1747,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169667,
+            "best_injection_MW": 4.0682,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478535,
+            "best_injection_MW": 4.5425,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478581,
+            "best_injection_MW": 4.543,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478581,
+        "worst_binding_constraint": "branch31"
+      },
+      "9": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169662,
+            "best_injection_MW": 4.3748,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168375,
+            "best_injection_MW": 4.3734,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478642,
+            "best_injection_MW": 4.8148,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169671,
+            "best_injection_MW": 3.7549,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478621,
+            "best_injection_MW": 4.192,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478668,
+            "best_injection_MW": 4.1924,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478668,
+        "worst_binding_constraint": "branch31"
+      },
+      "10": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169665,
+            "best_injection_MW": 4.0375,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168464,
+            "best_injection_MW": 4.0362,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478717,
+            "best_injection_MW": 4.4313,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169674,
+            "best_injection_MW": 3.4178,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478696,
+            "best_injection_MW": 3.8086,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478744,
+            "best_injection_MW": 3.8088,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478744,
+        "worst_binding_constraint": "branch31"
+      },
+      "11": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169668,
+            "best_injection_MW": 3.8086,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168436,
+            "best_injection_MW": 3.8074,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478771,
+            "best_injection_MW": 4.177,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169676,
+            "best_injection_MW": 3.1915,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478749,
+            "best_injection_MW": 3.557,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478798,
+            "best_injection_MW": 3.5571,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478798,
+        "worst_binding_constraint": "branch31"
+      },
+      "12": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169671,
+            "best_injection_MW": 3.5192,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168077,
+            "best_injection_MW": 3.5177,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.478848,
+            "best_injection_MW": 3.8605,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.16968,
+            "best_injection_MW": 2.913,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478827,
+            "best_injection_MW": 3.2519,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.478876,
+            "best_injection_MW": 3.2522,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.478876,
+        "worst_binding_constraint": "branch31"
+      },
+      "13": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169674,
+            "best_injection_MW": 3.1753,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.16814,
+            "best_injection_MW": 3.1739,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.47893,
+            "best_injection_MW": 3.471,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169683,
+            "best_injection_MW": 2.5706,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.478909,
+            "best_injection_MW": 2.864,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.47896,
+            "best_injection_MW": 2.8641,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.47896,
+        "worst_binding_constraint": "branch31"
+      },
+      "14": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.16968,
+            "best_injection_MW": 2.5673,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168441,
+            "best_injection_MW": 2.5665,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479075,
+            "best_injection_MW": 2.7916,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169689,
+            "best_injection_MW": 1.9631,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479054,
+            "best_injection_MW": 2.1852,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479107,
+            "best_injection_MW": 2.1853,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.479107,
+        "worst_binding_constraint": "branch31"
+      },
+      "15": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169683,
+            "best_injection_MW": 2.2889,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168494,
+            "best_injection_MW": 2.2883,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479145,
+            "best_injection_MW": 2.4829,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169692,
+            "best_injection_MW": 1.6895,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479124,
+            "best_injection_MW": 1.8812,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479178,
+            "best_injection_MW": 1.8813,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.479178,
+        "worst_binding_constraint": "branch31"
+      },
+      "16": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169686,
+            "best_injection_MW": 2.0013,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.168484,
+            "best_injection_MW": 2.0007,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479222,
+            "best_injection_MW": 2.1637,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169695,
+            "best_injection_MW": 1.4082,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479202,
+            "best_injection_MW": 1.5684,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479257,
+            "best_injection_MW": 1.5686,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.479257,
+        "worst_binding_constraint": "branch31"
+      },
+      "17": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.16969,
+            "best_injection_MW": 1.7104,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 0.36784,
+            "best_injection_MW": 1.3706,
+            "binding": "branch23",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.4793,
+            "best_injection_MW": 1.8394,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169698,
+            "best_injection_MW": 1.1204,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479279,
+            "best_injection_MW": 1.2471,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479335,
+            "best_injection_MW": 1.2471,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C3+C4",
+        "worst_min_violation_margin": 1.479335,
+        "worst_binding_constraint": "branch31"
+      },
+      "18": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171533,
+            "best_injection_MW": 3.0223,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171637,
+            "best_injection_MW": 2.4191,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.47985,
+            "best_injection_MW": 2.6926,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.16962,
+            "best_injection_MW": 3.0206,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479596,
+            "best_injection_MW": 3.298,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479664,
+            "best_injection_MW": 2.6924,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.47985,
+        "worst_binding_constraint": "branch31"
+      },
+      "19": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171541,
+            "best_injection_MW": 2.5973,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171646,
+            "best_injection_MW": 2.0031,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479856,
+            "best_injection_MW": 2.2327,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169193,
+            "best_injection_MW": 2.5956,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479602,
+            "best_injection_MW": 2.8289,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.47967,
+            "best_injection_MW": 2.2326,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.479856,
+        "worst_binding_constraint": "branch31"
+      },
+      "20": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171549,
+            "best_injection_MW": 2.1434,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171654,
+            "best_injection_MW": 1.5503,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479863,
+            "best_injection_MW": 1.725,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169183,
+            "best_injection_MW": 2.1421,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479608,
+            "best_injection_MW": 2.3203,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479676,
+            "best_injection_MW": 1.7249,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.479863,
+        "worst_binding_constraint": "branch31"
+      },
+      "21": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171557,
+            "best_injection_MW": 1.7103,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171662,
+            "best_injection_MW": 1.1206,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479869,
+            "best_injection_MW": 1.2465,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 0.367902,
+            "best_injection_MW": 1.3702,
+            "binding": "branch23",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479613,
+            "best_injection_MW": 1.8385,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479682,
+            "best_injection_MW": 1.2464,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.479869,
+        "worst_binding_constraint": "branch31"
+      },
+      "22": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.170979,
+            "best_injection_MW": 5.4455,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.17098,
+            "best_injection_MW": 6.2031,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479413,
+            "best_injection_MW": 6.0742,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169643,
+            "best_injection_MW": 6.2,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479193,
+            "best_injection_MW": 6.0735,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479193,
+            "best_injection_MW": 6.8337,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.479413,
+        "worst_binding_constraint": "branch31"
+      },
+      "23": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171035,
+            "best_injection_MW": 5.0072,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171035,
+            "best_injection_MW": 5.7528,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479457,
+            "best_injection_MW": 5.591,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169649,
+            "best_injection_MW": 5.7498,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479235,
+            "best_injection_MW": 5.5901,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479235,
+            "best_injection_MW": 6.3379,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.479457,
+        "worst_binding_constraint": "branch31"
+      },
+      "24": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171256,
+            "best_injection_MW": 2.9089,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171256,
+            "best_injection_MW": 3.6475,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.479628,
+            "best_injection_MW": 3.2429,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169671,
+            "best_injection_MW": 3.6457,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.479395,
+            "best_injection_MW": 3.2425,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.479395,
+            "best_injection_MW": 3.9837,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.479628,
+        "worst_binding_constraint": "branch31"
+      },
+      "25": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.16964,
+            "best_injection_MW": 6.3981,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169393,
+            "best_injection_MW": 6.3977,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477867,
+            "best_injection_MW": 7.9508,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169642,
+            "best_injection_MW": 6.3974,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.47774,
+            "best_injection_MW": 7.9487,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.477776,
+            "best_injection_MW": 7.9493,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477867,
+        "worst_binding_constraint": "branch31"
+      },
+      "26": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169643,
+            "best_injection_MW": 6.1193,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169484,
+            "best_injection_MW": 6.1192,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477758,
+            "best_injection_MW": 7.6368,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169645,
+            "best_injection_MW": 6.1186,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.477634,
+            "best_injection_MW": 7.6347,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.477669,
+            "best_injection_MW": 7.6353,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477758,
+        "worst_binding_constraint": "branch31"
+      },
+      "27": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169648,
+            "best_injection_MW": 5.8989,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169604,
+            "best_injection_MW": 5.8995,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477277,
+            "best_injection_MW": 7.3882,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169649,
+            "best_injection_MW": 5.8975,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.477169,
+            "best_injection_MW": 7.3851,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.477199,
+            "best_injection_MW": 7.386,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477277,
+        "worst_binding_constraint": "branch31"
+      },
+      "28": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169673,
+            "best_injection_MW": 5.5343,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169738,
+            "best_injection_MW": 5.5349,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477039,
+            "best_injection_MW": 6.9661,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169654,
+            "best_injection_MW": 5.5333,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.476937,
+            "best_injection_MW": 6.964,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.476965,
+            "best_injection_MW": 6.9646,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477039,
+        "worst_binding_constraint": "branch31"
+      },
+      "29": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.169861,
+            "best_injection_MW": 4.8734,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.169929,
+            "best_injection_MW": 4.8737,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477042,
+            "best_injection_MW": 6.217,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.16966,
+            "best_injection_MW": 4.8725,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.476939,
+            "best_injection_MW": 6.2157,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.476967,
+            "best_injection_MW": 6.2161,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477042,
+        "worst_binding_constraint": "branch31"
+      },
+      "30": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.170443,
+            "best_injection_MW": 2.929,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.170519,
+            "best_injection_MW": 2.9292,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477468,
+            "best_injection_MW": 4.0081,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169679,
+            "best_injection_MW": 2.9278,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.477347,
+            "best_injection_MW": 4.0073,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.477379,
+            "best_injection_MW": 4.0075,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477468,
+        "worst_binding_constraint": "branch31"
+      },
+      "31": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.170694,
+            "best_injection_MW": 2.1745,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.170774,
+            "best_injection_MW": 2.1746,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.477751,
+            "best_injection_MW": 3.1622,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169687,
+            "best_injection_MW": 2.1736,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.477617,
+            "best_injection_MW": 3.162,
+            "binding": "branch31",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.477652,
+            "best_injection_MW": 3.1621,
+            "binding": "branch31",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C4",
+        "worst_min_violation_margin": 1.477751,
+        "worst_binding_constraint": "branch31"
+      },
+      "32": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.171072,
+            "best_injection_MW": 1.161,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.171157,
+            "best_injection_MW": 1.1611,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.171117,
+            "best_injection_MW": 1.8952,
+            "binding": "branch16",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.169698,
+            "best_injection_MW": 1.1604,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.169689,
+            "best_injection_MW": 1.8946,
+            "binding": "branch20",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 0.367841,
+            "best_injection_MW": 1.5377,
+            "binding": "branch23",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.171157,
+        "worst_binding_constraint": "branch16"
+      }
+    }
+  },
+  "IEEE69": {
+    "semantics": "scenario-dependent recourse: a bus is viable iff EVERY subset admits SOME feasible injection",
+    "n_buses_tested": 68,
+    "n_subsets": 6,
+    "injection_range_MW": [
+      0.0,
+      50.0
+    ],
+    "method": "coarse scan (0.5/2.0 MW) + adaptive ternary refinement to 1e-4 MW",
+    "viable_single_site_buses": [],
+    "any_single_bus_viable": false,
+    "least_violating_bus": "26",
+    "least_violating_bus_margin": 1.370056,
+    "least_violating_bus_binding": "branch44",
+    "per_bus": {
+      "1": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 27.5569,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 27.8912,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 27.7768,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 24.4036,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 24.2906,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26925,
+            "best_injection_MW": 23.8379,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "2": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 27.5577,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 27.892,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 27.7776,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 24.4041,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 24.2911,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269248,
+            "best_injection_MW": 23.8382,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "3": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794554,
+            "best_injection_MW": 26.6409,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794572,
+            "best_injection_MW": 27.3751,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794569,
+            "best_injection_MW": 27.2605,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 23.5205,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 23.4071,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26924,
+            "best_injection_MW": 23.3597,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794572,
+        "worst_binding_constraint": "branch25"
+      },
+      "4": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794542,
+            "best_injection_MW": 21.1834,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794559,
+            "best_injection_MW": 21.9151,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794556,
+            "best_injection_MW": 21.8008,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.7698,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.6567,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269134,
+            "best_injection_MW": 18.7745,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794559,
+        "worst_binding_constraint": "branch25"
+      },
+      "5": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794378,
+            "best_injection_MW": 21.659,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794387,
+            "best_injection_MW": 22.3598,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794386,
+            "best_injection_MW": 22.2497,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 19.0789,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.9693,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.267721,
+            "best_injection_MW": 19.0113,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794387,
+        "worst_binding_constraint": "branch25"
+      },
+      "6": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794244,
+            "best_injection_MW": 21.4058,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794248,
+            "best_injection_MW": 22.0845,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794247,
+            "best_injection_MW": 21.9774,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.8543,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.7474,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266576,
+            "best_injection_MW": 18.7651,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794248,
+        "worst_binding_constraint": "branch25"
+      },
+      "7": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794226,
+            "best_injection_MW": 20.526,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794228,
+            "best_injection_MW": 21.2027,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794228,
+            "best_injection_MW": 21.0959,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.1575,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 18.051,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266407,
+            "best_injection_MW": 18.1065,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794228,
+        "worst_binding_constraint": "branch25"
+      },
+      "8": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794223,
+            "best_injection_MW": 19.6529,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794225,
+            "best_injection_MW": 20.3282,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794224,
+            "best_injection_MW": 20.2216,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 17.4073,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 17.301,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266373,
+            "best_injection_MW": 17.3845,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794225,
+        "worst_binding_constraint": "branch25"
+      },
+      "9": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794341,
+            "best_injection_MW": 6.0318,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794354,
+            "best_injection_MW": 6.0329,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794352,
+            "best_injection_MW": 6.0327,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.8731,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.873,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268318,
+            "best_injection_MW": 4.6959,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794354,
+        "worst_binding_constraint": "branch25"
+      },
+      "10": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794331,
+            "best_injection_MW": 5.7513,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794344,
+            "best_injection_MW": 5.7518,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794342,
+            "best_injection_MW": 5.7517,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.6412,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.6411,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268361,
+            "best_injection_MW": 4.4748,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794344,
+        "worst_binding_constraint": "branch25"
+      },
+      "11": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794313,
+            "best_injection_MW": 4.6003,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794325,
+            "best_injection_MW": 4.6008,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794323,
+            "best_injection_MW": 4.6008,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 3.6396,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 3.6395,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268544,
+            "best_injection_MW": 3.5088,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794325,
+        "worst_binding_constraint": "branch25"
+      },
+      "12": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794314,
+            "best_injection_MW": 3.2768,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794327,
+            "best_injection_MW": 3.2772,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794325,
+            "best_injection_MW": 3.2771,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.4938,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.4937,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268756,
+            "best_injection_MW": 2.4048,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794327,
+        "worst_binding_constraint": "branch25"
+      },
+      "13": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794263,
+            "best_injection_MW": 3.2108,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794275,
+            "best_injection_MW": 3.2112,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794273,
+            "best_injection_MW": 3.2111,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.4399,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.4398,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26877,
+            "best_injection_MW": 2.3529,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794275,
+        "worst_binding_constraint": "branch25"
+      },
+      "14": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794217,
+            "best_injection_MW": 3.1453,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794229,
+            "best_injection_MW": 3.1456,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794227,
+            "best_injection_MW": 3.1456,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.3861,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.386,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268784,
+            "best_injection_MW": 2.3011,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794229,
+        "worst_binding_constraint": "branch25"
+      },
+      "15": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794211,
+            "best_injection_MW": 3.1137,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794222,
+            "best_injection_MW": 3.1138,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79422,
+            "best_injection_MW": 3.1138,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.3622,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.3622,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268789,
+            "best_injection_MW": 2.2788,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794222,
+        "worst_binding_constraint": "branch25"
+      },
+      "16": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.79422,
+            "best_injection_MW": 2.8271,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794231,
+            "best_injection_MW": 2.8272,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794229,
+            "best_injection_MW": 2.8272,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.1133,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.1133,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268834,
+            "best_injection_MW": 2.0387,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794231,
+        "worst_binding_constraint": "branch25"
+      },
+      "17": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794255,
+            "best_injection_MW": 2.4489,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794267,
+            "best_injection_MW": 2.449,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794265,
+            "best_injection_MW": 2.449,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.785,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.785,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268894,
+            "best_injection_MW": 1.7223,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794267,
+        "worst_binding_constraint": "branch25"
+      },
+      "18": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794281,
+            "best_injection_MW": 2.0826,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794293,
+            "best_injection_MW": 2.0827,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794291,
+            "best_injection_MW": 2.0827,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4663,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4663,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268953,
+            "best_injection_MW": 1.4148,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794293,
+        "worst_binding_constraint": "branch25"
+      },
+      "19": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794274,
+            "best_injection_MW": 2.08,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794286,
+            "best_injection_MW": 2.08,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794284,
+            "best_injection_MW": 2.08,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4646,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4646,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268954,
+            "best_injection_MW": 1.4131,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794286,
+        "worst_binding_constraint": "branch25"
+      },
+      "20": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794263,
+            "best_injection_MW": 2.0734,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794275,
+            "best_injection_MW": 2.0735,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794274,
+            "best_injection_MW": 2.0735,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4594,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4594,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.268956,
+            "best_injection_MW": 1.4081,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794275,
+        "worst_binding_constraint": "branch25"
+      },
+      "21": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794351,
+            "best_injection_MW": 1.3451,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794365,
+            "best_injection_MW": 1.3452,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794363,
+            "best_injection_MW": 1.3452,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.8263,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.8263,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269078,
+            "best_injection_MW": 0.7978,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794365,
+        "worst_binding_constraint": "branch25"
+      },
+      "22": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794351,
+            "best_injection_MW": 1.3122,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794365,
+            "best_injection_MW": 1.3122,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794363,
+            "best_injection_MW": 1.3122,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.7979,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.7979,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269084,
+            "best_injection_MW": 0.7703,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794365,
+        "worst_binding_constraint": "branch25"
+      },
+      "23": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794343,
+            "best_injection_MW": 1.3121,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794357,
+            "best_injection_MW": 1.3122,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794355,
+            "best_injection_MW": 1.3122,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.7982,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.7982,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269084,
+            "best_injection_MW": 0.7707,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794357,
+        "worst_binding_constraint": "branch25"
+      },
+      "24": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794352,
+            "best_injection_MW": 1.1363,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794366,
+            "best_injection_MW": 1.1363,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794364,
+            "best_injection_MW": 1.1363,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.6461,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.6461,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269115,
+            "best_injection_MW": 0.624,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794366,
+        "worst_binding_constraint": "branch25"
+      },
+      "25": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794346,
+            "best_injection_MW": 1.1346,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.79436,
+            "best_injection_MW": 1.1346,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794358,
+            "best_injection_MW": 1.1346,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.6452,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.6452,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269116,
+            "best_injection_MW": 0.6231,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.79436,
+        "worst_binding_constraint": "branch25"
+      },
+      "26": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.9639,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 0.0,
+            "best_injection_MW": 0.5,
+            "binding": "Vmax(1.0500)",
+            "feasible": true
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.268273,
+            "best_injection_MW": 0.9437,
+            "binding": "branch63",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.5696,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.5696,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269131,
+            "best_injection_MW": 0.5502,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C2+C3",
+        "worst_min_violation_margin": 1.370056,
+        "worst_binding_constraint": "branch44"
+      },
+      "27": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.5897,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.5897,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 0.5897,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.5126,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.5126,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.4943,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "28": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.4222,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.4222,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.4222,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.367,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.367,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.3538,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "29": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.2544,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.2544,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.2544,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2211,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2211,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.2132,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "30": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.2543,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.2543,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.2543,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2211,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2211,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.2131,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "31": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.2544,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.2544,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.2544,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2211,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2211,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.2132,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "32": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.2545,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.2545,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.2545,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2212,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2212,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.2133,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "33": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.1642,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.1642,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.1642,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.1428,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.1428,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.1376,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "34": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.0379,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.0379,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794571,
+            "best_injection_MW": 0.0379,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.033,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.033,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.0318,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "35": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 2.1306,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.7319,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.7319,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.9065,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.9065,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 1.4571,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "36": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.9646,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.566,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.566,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.7621,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.7621,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 1.318,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "37": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.7987,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.4003,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.4003,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.6178,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.6178,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 1.1789,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "38": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.7979,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.3995,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.3995,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.6172,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.6172,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 1.1784,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "39": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.6453,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.2469,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.2469,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4845,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4845,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 1.0505,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "40": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.4949,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.098,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.098,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.353,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.353,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.9249,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "41": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.4838,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.0872,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.0872,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3437,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3437,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.9162,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "42": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.4825,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.0858,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.0858,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3427,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3427,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.9153,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "43": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.4442,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.0475,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.0475,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3094,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3094,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.8832,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "44": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.4444,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 1.0478,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 1.0478,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3095,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370055,
+            "best_injection_MW": 1.3095,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.8834,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "45": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 1.2007,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.8042,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 0.8042,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 0.0,
+            "best_injection_MW": 0.5,
+            "binding": "Vmax(1.0500)",
+            "feasible": true
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.268367,
+            "best_injection_MW": 1.0725,
+            "binding": "branch63",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269253,
+            "best_injection_MW": 0.6789,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "46": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 5.4922,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 5.4922,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 5.4922,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.7738,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.7738,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269251,
+            "best_injection_MW": 4.6028,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "47": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 5.4987,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 5.4987,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 5.4987,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.7779,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.7779,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269251,
+            "best_injection_MW": 4.6064,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "48": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 4.9953,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 4.9953,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 4.9953,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.3379,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 4.3379,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269251,
+            "best_injection_MW": 4.1815,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "49": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 2.4823,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 2.4823,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 2.4823,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.1574,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.1574,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269252,
+            "best_injection_MW": 2.0801,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "50": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794549,
+            "best_injection_MW": 0.2833,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794567,
+            "best_injection_MW": 0.2833,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794564,
+            "best_injection_MW": 0.2833,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2463,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2463,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269204,
+            "best_injection_MW": 0.2375,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794567,
+        "worst_binding_constraint": "branch25"
+      },
+      "51": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794555,
+            "best_injection_MW": 0.0235,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794573,
+            "best_injection_MW": 0.0235,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79457,
+            "best_injection_MW": 0.0235,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.0204,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.0204,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269249,
+            "best_injection_MW": 0.0197,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794573,
+        "worst_binding_constraint": "branch25"
+      },
+      "52": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794311,
+            "best_injection_MW": 13.545,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794312,
+            "best_injection_MW": 14.22,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794312,
+            "best_injection_MW": 14.1138,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.4463,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.3405,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266677,
+            "best_injection_MW": 12.601,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794312,
+        "worst_binding_constraint": "branch25"
+      },
+      "53": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794314,
+            "best_injection_MW": 13.4883,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794316,
+            "best_injection_MW": 14.1568,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794315,
+            "best_injection_MW": 14.0515,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.3884,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.2835,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266319,
+            "best_injection_MW": 12.5357,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794316,
+        "worst_binding_constraint": "branch25"
+      },
+      "54": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.79432,
+            "best_injection_MW": 13.3083,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794321,
+            "best_injection_MW": 13.9686,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794321,
+            "best_injection_MW": 13.8644,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.2175,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.1137,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26588,
+            "best_injection_MW": 12.3581,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794321,
+        "worst_binding_constraint": "branch25"
+      },
+      "55": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794326,
+            "best_injection_MW": 13.0789,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794327,
+            "best_injection_MW": 13.7322,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794327,
+            "best_injection_MW": 13.629,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.0129,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 11.9101,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.265498,
+            "best_injection_MW": 12.1516,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794327,
+        "worst_binding_constraint": "branch25"
+      },
+      "56": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794332,
+            "best_injection_MW": 13.6909,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794333,
+            "best_injection_MW": 14.3101,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794333,
+            "best_injection_MW": 14.2116,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.4064,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 12.3084,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.263567,
+            "best_injection_MW": 12.4571,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794333,
+        "worst_binding_constraint": "branch25"
+      },
+      "57": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794347,
+            "best_injection_MW": 12.8965,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794348,
+            "best_injection_MW": 13.5057,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794348,
+            "best_injection_MW": 13.4087,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 11.7816,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 11.6853,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.263043,
+            "best_injection_MW": 11.8597,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794348,
+        "worst_binding_constraint": "branch25"
+      },
+      "58": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794353,
+            "best_injection_MW": 12.5268,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794354,
+            "best_injection_MW": 13.1325,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794354,
+            "best_injection_MW": 13.0361,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 11.4881,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 11.3923,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.262885,
+            "best_injection_MW": 11.58,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794354,
+        "worst_binding_constraint": "branch25"
+      },
+      "59": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794363,
+            "best_injection_MW": 11.8406,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794364,
+            "best_injection_MW": 12.4417,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794364,
+            "best_injection_MW": 12.346,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 10.8845,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 10.7895,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.262774,
+            "best_injection_MW": 10.993,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794364,
+        "worst_binding_constraint": "branch25"
+      },
+      "60": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794366,
+            "best_injection_MW": 11.8094,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794368,
+            "best_injection_MW": 12.4044,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794367,
+            "best_injection_MW": 12.3096,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 10.846,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 10.7519,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26246,
+            "best_injection_MW": 10.9464,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794368,
+        "worst_binding_constraint": "branch25"
+      },
+      "61": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794495,
+            "best_injection_MW": 2.7342,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794509,
+            "best_injection_MW": 2.7344,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794496,
+            "best_injection_MW": 3.2357,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.3819,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.8808,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266243,
+            "best_injection_MW": 2.7941,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794509,
+        "worst_binding_constraint": "branch25"
+      },
+      "62": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794499,
+            "best_injection_MW": 2.5283,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794513,
+            "best_injection_MW": 2.5284,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794501,
+            "best_injection_MW": 3.0292,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.2028,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.701,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26633,
+            "best_injection_MW": 2.621,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794513,
+        "worst_binding_constraint": "branch25"
+      },
+      "63": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794499,
+            "best_injection_MW": 2.54,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794513,
+            "best_injection_MW": 2.5408,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794501,
+            "best_injection_MW": 3.0377,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.2113,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 2.706,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.266072,
+            "best_injection_MW": 2.6251,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794513,
+        "worst_binding_constraint": "branch25"
+      },
+      "64": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.79453,
+            "best_injection_MW": 1.0769,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794546,
+            "best_injection_MW": 1.0771,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794531,
+            "best_injection_MW": 1.5719,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.9403,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 1.4326,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 0.0,
+            "best_injection_MW": 0.5,
+            "binding": "Vmax(1.0500)",
+            "feasible": true
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794546,
+        "worst_binding_constraint": "branch25"
+      },
+      "65": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794545,
+            "best_injection_MW": 0.233,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794562,
+            "best_injection_MW": 0.233,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.79456,
+            "best_injection_MW": 0.233,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2025,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.2025,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.26921,
+            "best_injection_MW": 0.1953,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794562,
+        "worst_binding_constraint": "branch25"
+      },
+      "66": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.79455,
+            "best_injection_MW": 0.1163,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794568,
+            "best_injection_MW": 0.1163,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794565,
+            "best_injection_MW": 0.1163,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.1011,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.1011,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269232,
+            "best_injection_MW": 0.0975,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794568,
+        "worst_binding_constraint": "branch25"
+      },
+      "67": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794533,
+            "best_injection_MW": 0.3615,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.79455,
+            "best_injection_MW": 0.3615,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794547,
+            "best_injection_MW": 0.3615,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.3141,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.3141,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269186,
+            "best_injection_MW": 0.3029,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.79455,
+        "worst_binding_constraint": "branch25"
+      },
+      "68": {
+        "viable_single_site": false,
+        "subsets": {
+          "C1+C2": {
+            "min_violation_margin": 1.794544,
+            "best_injection_MW": 0.1807,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C3": {
+            "min_violation_margin": 1.794562,
+            "best_injection_MW": 0.1807,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C1+C4": {
+            "min_violation_margin": 1.794559,
+            "best_injection_MW": 0.1807,
+            "binding": "branch25",
+            "feasible": false
+          },
+          "C2+C3": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.157,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C2+C4": {
+            "min_violation_margin": 1.370056,
+            "best_injection_MW": 0.157,
+            "binding": "branch44",
+            "feasible": false
+          },
+          "C3+C4": {
+            "min_violation_margin": 1.269219,
+            "best_injection_MW": 0.1514,
+            "binding": "branch63",
+            "feasible": false
+          }
+        },
+        "worst_subset": "C1+C3",
+        "worst_min_violation_margin": 1.794562,
+        "worst_binding_constraint": "branch25"
+      }
+    }
+  },
+  "_verdict": "no single site viable on either feeder under scenario-dependent recourse",
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_ac_resumable.py",
+    "generator_sha256": "b6acee58cb1a65fe",
+    "source_signature": {
+      "src/run_ac_resumable.py": "b6acee58cb1a65fe",
+      "src/run_ac_single_site_audit_v2.py": "15b4d47610f87bf4",
+      "src/resumable.py": "5d01d061e01b9b02",
+      "src/robust_planner_v3.py": "c8b4934171977d92",
+      "src/recovery_certificate.py": "878cce849c8ad81a",
+      "src/scenario.py": "d1497e1825b55830",
+      "src/network_loader.py": "ae04006c5b46e37f",
+      "src/ac_powerflow.py": "f08febbd0de2ac0d",
+      "src/ac_certify_v3.py": "a3353726c1083483",
+      "src/build_scenario.py": "8ec8f93c55f02c79",
+      "config/config.yml": "241e0634647110b5",
+      "config/cost_model.yml": "3f77894c7d008789"
+    },
+    "execution": {
+      "mode": "resumable checkpointed",
+      "tasks": 100,
+      "invocations": 1
+    },
+    "generated_at": "2026-09-23T16:36:01.595596+00:00"
+  }
+}

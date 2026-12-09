@@ -1,0 +1,41 @@
+{
+  "_doc": "Registered differences between regenerated artifacts and the frozen reference set. Each entry is narrow and is explained in docs/DISCREPANCY_REGISTER.md. Applied by python/compare_artifacts.py; disable with --no-registered.",
+  "global_recovery_sweep.json": {
+    "id": "D9",
+    "list_key": "Trec_min",
+    "subset_lists": [
+      "/IEEE33/global_sweep",
+      "/IEEE69/global_sweep"
+    ],
+    "reference_only_keys": [
+      "/_note"
+    ]
+  },
+  "registry_v4.json": {
+    "id": "D9, D10",
+    "list_key": "Trec_min",
+    "subset_lists": [
+      "/global_recovery_sweep/IEEE33/global_sweep",
+      "/global_recovery_sweep/IEEE69/global_sweep"
+    ],
+    "reference_only_keys": [
+      "/global_recovery_sweep/_note"
+    ],
+    "search_traces": [
+      "/rating_law_IEEE33/rows/*/grid_tests",
+      "/rating_law_IEEE69/rows/*/grid_tests"
+    ]
+  },
+  "rating_law_IEEE33.json": {
+    "id": "D10",
+    "search_traces": [
+      "/rows/*/grid_tests"
+    ]
+  },
+  "rating_law_IEEE69.json": {
+    "id": "D10",
+    "search_traces": [
+      "/rows/*/grid_tests"
+    ]
+  }
+}

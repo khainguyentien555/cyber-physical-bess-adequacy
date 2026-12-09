@@ -1,0 +1,27 @@
+# Normalise every text file to LF in the repository AND in working trees, on all
+# platforms. Required because checksums/REFERENCE_SHA256SUMS.txt records LF bytes.
+* text=auto eol=lf
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.csv   text eol=lf
+*.json  text eol=lf
+*.txt   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.cff   text eol=lf
+*.bib   text eol=lf
+*.ini   text eol=lf
+*.m     text eol=lf
+VERSION text eol=lf
+
+# Binary or byte-exact research artifacts: never normalise, never diff as text.
+# The exported MILPs are large; they are stored byte-exact so their checksums hold.
+*.mps   binary
+*.svg   binary
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.pptx  binary
+*.xlsx  binary
+*.zip   binary

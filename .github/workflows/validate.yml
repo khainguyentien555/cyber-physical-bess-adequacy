@@ -1,0 +1,156 @@
+name: Computational validation
+
+# Verifies the archival SHA-256 manifest, re-checks 175 manuscript-transcribed
+# anchors against the frozen artifacts, re-solves the exported planning MILPs
+# with an independent solver (HiGHS), runs the cross-artifact and negative-control
+# tests and the authors' 34-file regression suite (planner re-solves, certificate
+# sweeps, declared generators re-executed and compared with the artifacts,
+# independent replay, AC power flow), and rebuilds the figures and the workbook.
+# The multi-hour full regeneration (python/full_regeneration.py) is run before
+# each release, not in CI; see results/validation/RELEASE_EVIDENCE.md.
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }} (${{ matrix.deps }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, python: "3.12", deps: lock, full: true }
+          - { os: ubuntu-24.04, python: "3.11", deps: ranges, full: false }
+          - { os: ubuntu-24.04, python: "3.13", deps: ranges, full: false }
+          - { os: windows-latest, python: "3.12", deps: lock, full: false }
+    env:
+      MPLBACKEND: Agg
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Verify archival SHA-256 manifest and coverage
+        run: python python/verify_checksums.py
+
+      - name: Install dependencies (exact lock)
+        if: matrix.deps == 'lock'
+        run: python -m pip install -r environment/requirements-lock.txt
+
+      - name: Install dependencies (tested ranges)
+        if: matrix.deps == 'ranges'
+        run: python -m pip install -r requirements.txt
+
+      - name: Record environment
+        run: |
+          python --version
+          python -m pip freeze
+
+      - name: Structural, metadata, provenance and hygiene validation
+        run: python python/validate_repository.py
+
+      - name: Manuscript-anchor validation
+        run: python python/validate_manuscript_anchors.py
+
+      - name: Independent-solver check of the exported MILPs (HiGHS)
+        run: python python/cross_solver_check.py
+
+      - name: Cross-artifact consistency and negative controls
+        run: python -m pytest -q -p no:cacheprovider tests
+
+      - name: Authors' regression suite (about 10 min)
+        if: matrix.full
+        run: python python/run_canonical_suite.py
+
+      - name: Rebuild figures and companion workbook
+        if: matrix.full
+        run: python python/regenerate_figures.py
+
+      - name: Upload validation evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: validation-evidence-${{ matrix.os }}-py${{ matrix.python }}
+          path: |
+            results/validation/*.json
+            results/reproduced/figure_regeneration.json
+            results/reproduced/figures/
+          if-no-files-found: ignore
+          retention-days: 30
+
+  canonical-suite-windows:
+    # Informational portability job: MILP branch-and-cut results are not guaranteed
+    # to be bit-identical across operating systems, and one canonical test compares
+    # a plan hash rounded to 1e-10. A failure here is reported, not hidden, but does
+    # not fail the workflow. See docs/KNOWN_LIMITATIONS.md.
+    name: windows-latest / Python 3.12 — authors' suite (informational)
+    runs-on: windows-latest
+    timeout-minutes: 45
+    continue-on-error: true
+    env:
+      MPLBACKEND: Agg
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install dependencies (exact lock)
+        run: python -m pip install -r environment/requirements-lock.txt
+      - name: Authors' regression suite
+        run: python python/run_canonical_suite.py
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: canonical-suite-windows
+          path: results/validation/canonical_suite_report.json
+          if-no-files-found: ignore
+          retention-days: 30
+
+  citation-metadata:
+    name: Citation File Format schema
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Validate CITATION.cff against the CFF 1.2.0 schema
+        run: |
+          python -m pip install "cffconvert==2.0.0"
+          cffconvert --validate -i CITATION.cff

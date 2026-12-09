@@ -1,0 +1,16 @@
+parameter,value,unit,type,source_or_derivation
+Vslack,1.05,pu,assumption,ANSI C84.1 Range A upper bound; feeder-head boost for long feeders (SWEPT)
+Vmin_normal,0.95,pu,standard,ANSI C84.1 Range A lower service limit
+Vmin_emergency,0.90,pu,standard,ANSI C84.1 Range B / short-duration limit (hard event limit)
+diversity,0.20,ratio,assumption,transparent scenario assumption (NOT industry std); SWEPT in sensitivity
+pf_evcs,0.98,ratio,assumption,typical DCFC near-unity PF; SWEPT
+n_periods,6,count,assumption,30-min critical event window at 5-min resolution
+dt_min,5,min,assumption,control/SCADA reporting cadence
+soc0,0.90,frac,assumption,pre-event storage readiness; SWEPT (S4)
+soc_terminal_min,0.20,frac,assumption,post-event reserve requirement
+eta_ch/eta_dis,0.95,ratio,assumption,round-trip ~0.90 typical Li-ion
+branch_limit,derived,MVA,derived,base-peak |S_branch| x (1+0.60 headroom) per branch (SWEPT)
+Ssub,8.0,MVA,assumption,substation transformer rating (SWEPT)
+bess_power_cost,60.0,kUSD/MW-yr,assumption,order-of-magnitude annualized; SWEPT via cost-ratio sensitivity
+bess_energy_cost,25.0,kUSD/MWh-yr,assumption,annualized; SWEPT
+curt_cost,8.0,kUSD/MW-yr,assumption,contracted curtailment availability; SWEPT

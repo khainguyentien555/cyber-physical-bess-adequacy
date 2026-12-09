@@ -1,0 +1,171 @@
+{
+  "method": "lambda is fixed by EQUALITY to the full solver-returned lambda*; no epsilon-face relaxation is used in the active analysis. Six auxiliary LPs then give min/max of aggregate event discharge (Dev), event-terminal SoC, and recovery charge (Erec) over the solver-pinned optimal face, using the SAME joint certificate model via recovery_certificate.face_range(). lambda* is a finite-precision solver optimum, so this is described as a solver-pinned optimal face, not a claim of exact arithmetic.",
+  "reference_plan_hash": "e3a9cbc6b6cce2a2",
+  "scenario": "('C4',)",
+  "Trec_min": 30,
+  "s_ready": 0.9,
+  "ranges": {
+    "normal": {
+      "lambda_star_exact": "0.51716109",
+      "lambda_star": 0.517161,
+      "face_semantics": "solver-pinned optimal face (lambda == solver-returned lambda*)",
+      "eps_lambda": null,
+      "status": "Optimal",
+      "Dev_exact": [
+        "0.116942485",
+        "0.3593809259571131"
+      ],
+      "Dev_display": [
+        0.11694,
+        0.35938
+      ],
+      "Dev": [
+        0.11694,
+        0.35938
+      ],
+      "SoC_exact": [
+        "0.0",
+        "0.25519835599999996"
+      ],
+      "SoC_display": [
+        0.0,
+        0.2552
+      ],
+      "SoC": [
+        0.0,
+        0.2552
+      ],
+      "Erec_exact": [
+        "0.06701174916666666",
+        "0.27859143749999987"
+      ],
+      "Erec_display": [
+        0.06701,
+        0.27859
+      ],
+      "Erec": [
+        0.06701,
+        0.27859
+      ]
+    },
+    "event_x10": {
+      "lambda_star_exact": "1.1111111",
+      "lambda_star": 1.111111,
+      "face_semantics": "solver-pinned optimal face (lambda == solver-returned lambda*)",
+      "eps_lambda": null,
+      "status": "Optimal",
+      "Dev_exact": [
+        "0.0",
+        "0.21149756284500312"
+      ],
+      "Dev_display": [
+        0.0,
+        0.2115
+      ],
+      "Dev": [
+        0.0,
+        0.2115
+      ],
+      "SoC_exact": [
+        "0.155666698",
+        "0.37829571599999995"
+      ],
+      "SoC_display": [
+        0.15567,
+        0.3783
+      ],
+      "SoC": [
+        0.15567,
+        0.3783
+      ],
+      "Erec_exact": [
+        "0.04424510764083332",
+        "0.27859143749999987"
+      ],
+      "Erec_display": [
+        0.04425,
+        0.27859
+      ],
+      "Erec": [
+        0.04425,
+        0.27859
+      ]
+    },
+    "recovery_x10": {
+      "lambda_star_exact": "1.1111111",
+      "lambda_star": 1.111111,
+      "face_semantics": "solver-pinned optimal face (lambda == solver-returned lambda*)",
+      "eps_lambda": null,
+      "status": "Optimal",
+      "Dev_exact": [
+        "0.116942485",
+        "0.35938092564044244"
+      ],
+      "Dev_display": [
+        0.11694,
+        0.35938
+      ],
+      "Dev": [
+        0.11694,
+        0.35938
+      ],
+      "SoC_exact": [
+        "0.0",
+        "0.25519835599999996"
+      ],
+      "SoC_display": [
+        0.0,
+        0.2552
+      ],
+      "SoC": [
+        0.0,
+        0.2552
+      ],
+      "Erec_exact": [
+        "0.17382127166666667",
+        "0.442451125"
+      ],
+      "Erec_display": [
+        0.17382,
+        0.44245
+      ],
+      "Erec": [
+        0.17382,
+        0.44245
+      ]
+    }
+  },
+  "_ceiling_note": "Relaxed cases attain lambda* = 1/s_ready, the ceiling imposed by e_T <= Ebar; the face is degenerate so single-trajectory readings are NOT identified.",
+  "eps_num": 1e-06,
+  "_clause_A_decision": {
+    "max_Dev_decreases": true,
+    "min_SoC_increases": true,
+    "supported": true
+  },
+  "_clause_B_decision": {
+    "event_ranges_equal_within_eps_num": true,
+    "recovery_range_shifts_up": true,
+    "supported": true,
+    "max_abs_diff": 3.1667063415952157e-10,
+    "wording": "numerically unchanged within solver tolerance (NOT bitwise identical)"
+  },
+  "_clause_A_event": {
+    "supported_statement": "Event-stage thermal relaxation tightens the attainable bounds on aggregate event support: the maximum event discharge decreases and the minimum event-terminal SoC increases.",
+    "evidence": "max Dev 0.35938 -> 0.2115; min SoC 0.0 -> 0.15567",
+    "caveat": "intervals overlap; no unique event-discharge reduction and no percentage magnitude"
+  },
+  "_clause_B_recovery": {
+    "supported_statement": "Recovery-stage thermal relaxation leaves the attainable ranges of aggregate event discharge and event-terminal SoC NUMERICALLY UNCHANGED WITHIN SOLVER TOLERANCE while shifting the attainable recovery-charge range upward.",
+    "evidence": "Dev [0.11694, 0.35938] == [0.11694, 0.35938]; SoC [0.0, 0.2552] == [0.0, 0.2552]; Erec [0.06701, 0.27859] -> [0.17382, 0.44245]",
+    "caveat": "range equality of two aggregates does NOT establish equality of the full event trajectory; 'without affecting the event trajectory' is NOT claimed"
+  },
+  "_RETRACTED": "Point estimates from a single lambda-optimal vertex are NOT identified on this degenerate face and are withdrawn as mechanism magnitudes.",
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "certificate_module_sha256": "878cce849c8ad81a",
+    "generator_script": "src/run_optimal_face_analysis.py",
+    "generator_sha256": "13cea78e151de8c5",
+    "generated_at": "2026-09-09T09:16:45.264305+00:00"
+  }
+}

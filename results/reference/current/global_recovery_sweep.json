@@ -1,0 +1,68 @@
+{
+  "grid_resolution_min": 5,
+  "IEEE33": {
+    "global_sweep": [
+      {
+        "Trec_min": 50,
+        "global_planning_feasible": false
+      },
+      {
+        "Trec_min": 55,
+        "global_planning_feasible": false
+      },
+      {
+        "Trec_min": 60,
+        "global_planning_feasible": true,
+        "P": 2.1563,
+        "E": 0.4203,
+        "C": 1.9994,
+        "cost": 175.8809,
+        "sites": [
+          17,
+          21,
+          24,
+          32
+        ]
+      }
+    ],
+    "global_boundary_min": 60,
+    "fixed_reference_plan_boundary_min": 60,
+    "resizing_shifts_boundary": false
+  },
+  "IEEE69": {
+    "global_sweep": [
+      {
+        "Trec_min": 65,
+        "global_planning_feasible": false
+      },
+      {
+        "Trec_min": 70,
+        "global_planning_feasible": false
+      },
+      {
+        "Trec_min": 75,
+        "global_planning_feasible": true,
+        "P": 1.2156,
+        "E": 0.237,
+        "C": 1.0843,
+        "cost": 102.5367,
+        "sites": [
+          26,
+          45,
+          64
+        ]
+      }
+    ],
+    "global_boundary_min": 75,
+    "fixed_reference_plan_boundary_min": 75,
+    "resizing_shifts_boundary": false
+  },
+  "_note": "fixed-plan boundaries READ from recovery_certificate.json; resizing flag derived programmatically.",
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_global_sweep.py",
+    "generator_sha256": "0a58b5fcab3d97fd",
+    "generated_at": "2026-09-08T17:02:56.746057+00:00"
+  }
+}

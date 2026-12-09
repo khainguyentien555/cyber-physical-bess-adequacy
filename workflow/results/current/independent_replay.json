@@ -1,0 +1,101 @@
+{
+  "feeder": "IEEE33",
+  "Trec_min": 60,
+  "s_ready": 0.9,
+  "planner_feasible": true,
+  "worst_lambda": 1.034322,
+  "certificate_pass": true,
+  "worst_scenario": "('C4',)",
+  "replay": {
+    "soc_recursion": {
+      "max_abs_equality_residual": 6.250000017526958e-09
+    },
+    "soc_capacity": {
+      "max_inequality_violation": 0.0
+    },
+    "converter_limits": {
+      "max_inequality_violation": 0.0
+    },
+    "event_recovery_exclusivity": {
+      "max_inequality_violation": 0.0
+    },
+    "ev_service_balance": {
+      "max_abs_equality_residual": 2.7755575615628914e-17
+    },
+    "backlog_recursion": {
+      "max_abs_equality_residual": 6.666666697852097e-10
+    },
+    "terminal_backlog": {
+      "max_terminal_backlog": 0.0001,
+      "model_upper_bound": 0.0001,
+      "max_inequality_violation": 0.0,
+      "note": "d[j,T] <= 1e-4 is a MODEL CONSTRAINT with a nonzero upper bound, not a numerical tolerance; violation is measured against that bound"
+    },
+    "branch_flow_balance": {
+      "max_abs_equality_residual": 4.792284569177241e-08
+    },
+    "voltage_recursion": {
+      "max_abs_equality_residual": 4.997385882887784e-08
+    },
+    "branch_thermal_octagon": {
+      "max_inequality_violation": 4.927406371812992e-09
+    },
+    "substation_octagon": {
+      "max_inequality_violation": 0.0
+    },
+    "voltage_bounds": {
+      "max_inequality_violation": 0.0,
+      "vmin": 0.942412,
+      "vmax": 1.049415
+    },
+    "original_terminal_readiness": {
+      "max_inequality_violation": 0.0
+    },
+    "certificate_terminal_margin": {
+      "max_inequality_violation": 9.265974099115226e-10,
+      "lambda_star": 1.0343222,
+      "note": "e_bT >= lambda* * s_ready * Ebar_b"
+    },
+    "cyber_service_semantics": {
+      "max_inequality_violation": 1.1102230246251565e-16
+    },
+    "non_negativity": {
+      "max_inequality_violation": 4.0332321e-17
+    },
+    "_summary": {
+      "max_equality_residual": 4.997385882887784e-08,
+      "worst_inequality_over_its_tolerance": 0.004927406371812992,
+      "tol_eq": 1e-06,
+      "tol_ineq_default": 1e-06,
+      "family_tolerances": {},
+      "failing_families": [],
+      "PASS": true
+    }
+  },
+  "same_trajectory_ac": {
+    "timesteps_checked": 18,
+    "nonconverged": 0,
+    "worst_Vmin": 0.937673,
+    "worst_Vmax": 1.05,
+    "max_branch_overload_frac": 0.0,
+    "max_substation_overload_frac": 0.0,
+    "hard_violations": 0,
+    "violation_sample": [],
+    "trajectory": "exact certificate trajectory (not the 5-decimal publication copy)",
+    "PASS": true
+  },
+  "four_way_pass": true,
+  "broad_ac_battery_separate_statement": {
+    "operating_points_checked": 4794,
+    "hard_violations": 0,
+    "note": "SEPARATE broad robustness evidence. It does NOT contain the Trec=60min / s_ready=0.9 boundary case and is NOT the fourth leg of the same-boundary chain; the fourth leg is same_trajectory_ac."
+  },
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "verifier_sha256": "4e27c59d33920f5b",
+    "generator_script": "src/run_independent_replay.py",
+    "generator_sha256": "cc7f500470791162",
+    "generated_at": "2026-09-09T09:37:32.145258+00:00"
+  }
+}

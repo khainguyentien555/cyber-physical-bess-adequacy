@@ -1,0 +1,429 @@
+{
+  "feeder": "IEEE33",
+  "rows": {
+    "1.000": {
+      "multiplier": 1.0,
+      "global_boundary_min": 60,
+      "grid_tests": [
+        [
+          50,
+          false
+        ],
+        [
+          55,
+          false
+        ],
+        [
+          60,
+          true
+        ],
+        [
+          80,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          55,
+          0.94812867
+        ],
+        [
+          60,
+          1.0343222
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.017238706000000013,
+      "intercept": -1.6000000069293918e-07,
+      "T_star_continuous_min": 58.00900369204046,
+      "E_boundary_MWh": 0.42033,
+      "P_boundary_MW": 2.15629,
+      "wall_s": 32.4
+    },
+    "1.100": {
+      "multiplier": 1.1,
+      "global_boundary_min": 45,
+      "grid_tests": [
+        [
+          40,
+          false
+        ],
+        [
+          45,
+          true
+        ],
+        [
+          50,
+          true
+        ],
+        [
+          60,
+          true
+        ],
+        [
+          80,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          40,
+          0.96186015
+        ],
+        [
+          45,
+          1.0820927
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.02404651,
+      "intercept": -2.499999999239222e-07,
+      "T_star_continuous_min": 41.586086712791165,
+      "E_boundary_MWh": 0.37055,
+      "P_boundary_MW": 1.90093,
+      "wall_s": 36.8
+    },
+    "1.050": {
+      "multiplier": 1.05,
+      "global_boundary_min": 50,
+      "grid_tests": [
+        [
+          40,
+          false
+        ],
+        [
+          45,
+          false
+        ],
+        [
+          50,
+          true
+        ],
+        [
+          60,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          45,
+          0.92274381
+        ],
+        [
+          50,
+          1.0252709
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.020505417999999987,
+      "intercept": 6.661338147750939e-16,
+      "T_star_continuous_min": 48.767598885328745,
+      "E_boundary_MWh": 0.39544,
+      "P_boundary_MW": 2.02861,
+      "wall_s": 28.3
+    },
+    "1.200": {
+      "multiplier": 1.2,
+      "global_boundary_min": 35,
+      "grid_tests": [
+        [
+          30,
+          false
+        ],
+        [
+          35,
+          true
+        ],
+        [
+          40,
+          true
+        ],
+        [
+          45,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          25,
+          0.80256827
+        ],
+        [
+          30,
+          0.96308193
+        ]
+      ],
+      "censored_at_ceiling_min": [
+        35
+      ],
+      "slope_per_min": 0.032102732,
+      "intercept": -3.0000000039720476e-08,
+      "T_star_continuous_min": 31.14999776343023,
+      "E_boundary_MWh": 0.32078,
+      "P_boundary_MW": 1.64558,
+      "wall_s": 27.5
+    },
+    "1.300": {
+      "multiplier": 1.3,
+      "global_boundary_min": 25,
+      "grid_tests": [
+        [
+          20,
+          false
+        ],
+        [
+          25,
+          true
+        ],
+        [
+          30,
+          true
+        ],
+        [
+          40,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          20,
+          0.83570925
+        ],
+        [
+          25,
+          1.0446366
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.04178547000000001,
+      "intercept": -1.5000000030962468e-07,
+      "T_star_continuous_min": 23.93176743016173,
+      "E_boundary_MWh": 0.27279,
+      "P_boundary_MW": 1.39942,
+      "wall_s": 21.1
+    },
+    "1.500": {
+      "multiplier": 1.5,
+      "global_boundary_min": 15,
+      "grid_tests": [
+        [
+          10,
+          false
+        ],
+        [
+          15,
+          true
+        ],
+        [
+          20,
+          true
+        ],
+        [
+          30,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          10,
+          0.67627735
+        ],
+        [
+          15,
+          1.014416
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.06762773,
+      "intercept": 5.000000002919336e-08,
+      "T_star_continuous_min": 14.786833004745244,
+      "E_boundary_MWh": 0.20049,
+      "P_boundary_MW": 1.02851,
+      "wall_s": 17.3
+    },
+    "2.000": {
+      "multiplier": 2.0,
+      "global_boundary_min": 10,
+      "grid_tests": [
+        [
+          5,
+          false
+        ],
+        [
+          10,
+          true
+        ],
+        [
+          20,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          5,
+          0.49999997
+        ],
+        [
+          10,
+          0.99999995
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.099999996,
+      "intercept": -9.99999993922529e-09,
+      "T_star_continuous_min": 10.00000050000002,
+      "E_boundary_MWh": 0.09089,
+      "P_boundary_MW": 0.51666,
+      "wall_s": 11.3
+    },
+    "0.950": {
+      "multiplier": 0.95,
+      "global_boundary_min": 75,
+      "grid_tests": [
+        [
+          70,
+          false
+        ],
+        [
+          75,
+          true
+        ],
+        [
+          80,
+          true
+        ],
+        [
+          95,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          70,
+          0.9950962
+        ],
+        [
+          75,
+          1.0661745
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.014215660000000008,
+      "intercept": -5.551115123125783e-16,
+      "T_star_continuous_min": 70.34495760309404,
+      "E_boundary_MWh": 0.44799,
+      "P_boundary_MW": 2.29821,
+      "wall_s": 43.9
+    },
+    "0.900": {
+      "multiplier": 0.9,
+      "global_boundary_min": 90,
+      "grid_tests": [
+        [
+          50,
+          false
+        ],
+        [
+          70,
+          false
+        ],
+        [
+          80,
+          false
+        ],
+        [
+          85,
+          false
+        ],
+        [
+          90,
+          true
+        ],
+        [
+          180,
+          true
+        ],
+        [
+          360,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          85,
+          0.96985042
+        ],
+        [
+          90,
+          1.0269004
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.011409995999999988,
+      "intercept": 7.600000010432595e-07,
+      "T_star_continuous_min": 87.6423830472859,
+      "E_boundary_MWh": 0.47677,
+      "P_boundary_MW": 2.44584,
+      "wall_s": 195.5
+    },
+    "0.850": {
+      "multiplier": 0.85,
+      "global_boundary_min": 115,
+      "grid_tests": [
+        [
+          90,
+          false
+        ],
+        [
+          110,
+          false
+        ],
+        [
+          115,
+          true
+        ],
+        [
+          120,
+          true
+        ],
+        [
+          135,
+          true
+        ],
+        [
+          180,
+          true
+        ],
+        [
+          360,
+          true
+        ]
+      ],
+      "lambda_points": [
+        [
+          110,
+          0.96790132
+        ],
+        [
+          115,
+          1.0118968
+        ]
+      ],
+      "censored_at_ceiling_min": [],
+      "slope_per_min": 0.008799095999999996,
+      "intercept": 7.600000003771257e-07,
+      "T_star_continuous_min": 113.64795201688902,
+      "E_boundary_MWh": 0.50555,
+      "P_boundary_MW": 2.59347,
+      "wall_s": 276.7
+    }
+  },
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "certificate_module_sha256": "878cce849c8ad81a",
+    "generator_script": "src/run_rating_law.py",
+    "generator_sha256": "252ce72c39a201a1",
+    "generated_at": "2026-09-23T03:07:41.508569+00:00"
+  }
+}

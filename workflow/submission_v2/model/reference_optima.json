@@ -1,0 +1,35 @@
+{
+  "ieee33_base_tau10_ready02": {
+    "feeder": "IEEE33",
+    "latency_min": 10,
+    "s_ready": 0.2,
+    "Trec_min": 30,
+    "status": "Optimal",
+    "objective_kUSD_per_yr": 175.880875105,
+    "n_variables": 17132,
+    "n_constraints": 53924,
+    "n_integer": 4
+  },
+  "ieee33_boundary_tau10_ready09_trec60": {
+    "feeder": "IEEE33",
+    "latency_min": 10,
+    "s_ready": 0.9,
+    "Trec_min": 60,
+    "status": "Optimal",
+    "objective_kUSD_per_yr": 175.880875105,
+    "n_variables": 25646,
+    "n_constraints": 80390,
+    "n_integer": 4
+  },
+  "ieee69_boundary_tau10_ready09_trec75": {
+    "feeder": "IEEE69",
+    "latency_min": 10,
+    "s_ready": 0.9,
+    "Trec_min": 75,
+    "status": "Optimal",
+    "objective_kUSD_per_yr": 102.5367131,
+    "n_variables": 54851,
+    "n_constraints": 185099,
+    "n_integer": 4
+  }
+}

@@ -1,0 +1,65 @@
+# Gate 9 — NREL-ANCHORED annualized cost model (CRF-based)
+# NOTE: "NREL-anchored", NOT "fully sourced". CAPEX power/energy split is taken from
+# NREL; discount rate, FOM midpoint, site cost and charging-flexibility payment remain
+# ASSUMPTIONS and are swept.
+# Currency: 2024 USD. All CAPEX from NREL Annual Technology Baseline (ATB) 2024,
+# utility-scale lithium-ion battery storage, and NREL "Cost Projections for
+# Utility-Scale Battery Storage: 2025 Update".
+
+financial:
+  currency: "USD"
+  base_year: 2024
+  discount_rate: 0.05        # 5% — standard social discount rate for energy-system
+                             # optimization models; within the 2-7% range in the literature
+  lifetime_years: 15         # NREL ATB 2024 defines FOM to sustain rated capacity
+                             # over a 15-year battery lifetime
+  # CRF = r(1+r)^n / ((1+r)^n - 1) = 0.09634 for r=0.05, n=15
+  CRF: 0.09634
+
+bess_capex:
+  # NREL 2025 update decomposes 4-hr Li-ion system cost into separate power and
+  # energy components: Total($/kW) = Energy($/kWh) x Duration(hr) + Power($/kW)
+  power_USD_per_kW: 372      # NREL 2025 update, 2024 base year (bi-directional inverter,
+                             # power-proportional balance of system)
+  energy_USD_per_kWh: 241    # NREL 2025 update, 2024 base year (battery cabinets,
+                             # energy-proportional components)
+  fom_USD_per_kW_yr: 10      # NREL ATB 2024 4-hr battery FOM range $5-25/kW-yr; midpoint.
+                             # ATB alternative definition: 2.5% of $/kW capital.
+  site_interconnection_kUSD_yr: 5.0   # ASSUMPTION (not sourced): per-site fixed
+                             # interconnection/commissioning charge. Swept in sensitivity.
+
+# Derived annualized coefficients (computed by src/cost_model.py):
+#   power:  372 $/kW = 372,000 $/MW; x CRF 0.09634 = 35.84 k$/MW-yr
+#           + FOM 10 $/kW-yr = 10.0 k$/MW-yr  ->  45.84 k$/MW-yr
+#   energy: 241 $/kWh = 241,000 $/MWh; x CRF 0.09634 = 23.22 k$/MWh-yr
+
+charging_flexibility:
+  # NOT sourced to a specific tariff. Contracted emergency charging-correction
+  # availability payment. Treated as an EXPLICIT ASSUMPTION and swept over a wide
+  # range; the physical adequacy results are reported independently of it.
+  availability_kUSD_per_MW_yr: 8.0
+  activation_USD_per_MWh: 0.0    # not modelled: correction removes malicious excess,
+                                 # which is not delivered legitimate service
+  provenance: "ASSUMPTION - swept 0.5x to 4x; no verified tariff source"
+
+# ---- SCALE CROSS-CHECK (audit item) ----
+# The per-site BESS in this study is a few hundred kW, whereas the NREL utility-scale
+# benchmark represents a 60 MW system. NREL ATB 2024 also publishes a COMMERCIAL battery
+# category (100-2000 kW), which matches this study's per-site scale better.
+commercial_scale_crosscheck:
+  atb_commercial_lib_price_USD_per_kWh:
+    1_hr: 211
+    2_hr: 215
+    4_hr: 199
+    6_hr: 174
+    8_hr: 164
+  source: "NREL ATB 2024 Commercial Battery Storage (Ramasamy et al. 2023 ex-factory-gate LIB pack prices)"
+  fom_pct_of_capex: 0.025   # ATB 2024 commercial FOM = 2.5% of $/kW capital
+  note: >
+    Commercial-scale 4-hr LIB pack price (199 USD/kWh) is close to the utility-scale
+    energy component used here (241 USD/kWh, which includes energy-proportional BOS).
+    Because the physical adequacy envelope was shown to be COST-INVARIANT
+    (BESS power 2.156 MW identical across provisional, NREL-anchored and all +/-
+    multiplier cases), a scale correction of this magnitude cannot change the physical
+    conclusions; it can only shift the economic switching latency, which is already
+    reported as a cost-conditioned 5-25 min range.

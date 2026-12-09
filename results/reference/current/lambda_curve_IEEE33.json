@@ -1,0 +1,57 @@
+{
+  "feeder": "IEEE33",
+  "s_ready": 0.9,
+  "latency_min": 10,
+  "reference_plan_design_Trec_min": 60,
+  "reference_plan_hash": "e3a9cbc6b6cce2a2",
+  "curve": [
+    {
+      "Trec_min": 30,
+      "worst_lambda": 0.517161,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 35,
+      "worst_lambda": 0.603355,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 40,
+      "worst_lambda": 0.689548,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 45,
+      "worst_lambda": 0.775742,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 50,
+      "worst_lambda": 0.861935,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 55,
+      "worst_lambda": 0.948129,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 60,
+      "worst_lambda": 1.034322,
+      "worst_scenario": "('C4',)"
+    },
+    {
+      "Trec_min": 65,
+      "worst_lambda": 1.111111,
+      "worst_scenario": "()"
+    }
+  ],
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "certificate_module_sha256": "878cce849c8ad81a",
+    "generator_script": "src/run_lambda_curves.py",
+    "generator_sha256": "ed4616c7dda2d33e",
+    "generated_at": "2026-09-22T13:51:32.717682+00:00"
+  }
+}

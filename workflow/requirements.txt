@@ -1,0 +1,5 @@
+numpy>=1.24
+scipy>=1.10
+pulp==3.3.2
+pyyaml>=6.0
+# solver: CBC bundled with pulp (pulp.PULP_CBC_CMD)

@@ -1,0 +1,65 @@
+# config.yml — single source of truth for all scenario parameters.
+# scenario.py is GENERATED from this file; nothing is hand-copied.
+# Every value here is traced in parameter_sources.csv.
+
+electrical:
+  Vslack_pu: 1.05          # substation LTC setpoint (justified: mid-range of
+                           # ANSI C84.1 Range A service band 0.95-1.05; utilities
+                           # commonly set feeder-head above nominal for long feeders)
+  Vmin_normal_pu: 0.95     # normal planning band lower limit (ANSI C84.1 Range A)
+  Vmin_emergency_pu: 0.90  # emergency/event band lower limit (ANSI C84.1 Range B)
+  Vmax_pu: 1.05
+  intended_target_Vmin: 0.95   # intended build-out sits at normal-band edge
+
+buildout:
+  # diversity = intended coincident charging / installed nameplate.
+  # Treated as a TRANSPARENT SCENARIO ASSUMPTION (not an industry standard);
+  # swept in sensitivity. 0.20 => coordinated attack can command full nameplate.
+  diversity: 0.20
+  pf_evcs: 0.98            # EVCS operating power factor
+
+# Event / temporal model for BESS energy adequacy
+event:
+  n_periods: 6            # T
+  n_recovery: 6            # post-event recovery window (30 min) for backlog + recharge
+  dt_min: 5               # 5-min steps -> 30-min critical event window
+  soc0: 0.90              # initial SoC fraction of Ebar
+  soc_terminal_min: 0.20  # required terminal reserve
+  eta_ch: 0.95
+  eta_dis: 0.95
+
+# Cluster placement (electrically distant tail buses) and relative shape weights.
+clusters:
+  IEEE33:
+    C1: {mid: 18, w: 0.8}
+    C2: {mid: 22, w: 0.8}
+    C3: {mid: 25, w: 1.0}
+    C4: {mid: 33, w: 1.0}
+    bess_cand_mids: [18, 22, 25, 33]   # co-located with EVCS clusters (realistic CPO siting)
+  IEEE69:
+    C1: {mid: 27, w: 0.8}
+    C2: {mid: 46, w: 0.8}
+    C3: {mid: 61, w: 1.2}
+    C4: {mid: 65, w: 1.0}
+    bess_cand_mids: [27, 46, 61, 65]   # co-located with EVCS clusters
+
+# Branch / transformer thermal limits (apparent power, MVA).
+# DERIVED: base-case peak branch loading x (1 + headroom). Synthetic, labeled,
+# swept in sensitivity. Substation = transformer apparent-power limit.
+thermal:
+  headroom: 0.60          # 60% headroom above intended-peak branch flow
+  Ssub_MVA: 8.0           # substation transformer apparent-power rating
+
+# Cost coefficients (annualized, USD-2024). Provenance in parameter_sources.csv.
+cost:
+  currency_year: 2024
+  bess_power_kUSD_per_MW_yr: 60.0
+  bess_energy_kUSD_per_MWh_yr: 25.0
+  bess_site_kUSD_yr: 5.0
+  curt_kUSD_per_MW_yr: 8.0
+  v2g_kUSD_per_MW_yr: 15.0
+
+planning:
+  PMAX_MW: 2.0            # per-site BESS power cap (config; swept in sensitivity)
+  EMAX_MWh: 4.0           # per-site BESS energy cap (config; swept)
+  ac_branch_margin: 0.99  # CALIBRATED: tightest margin with zero hard AC violations (1.00 gives 8)

@@ -1,0 +1,432 @@
+{
+  "_sources": {
+    "discount_rate": 0.05,
+    "lifetime_years": 15,
+    "CRF": 0.09634,
+    "bess_power_USD_per_kW": 372,
+    "bess_energy_USD_per_kWh": 241,
+    "fom_USD_per_kW_yr": 10,
+    "derived_power_kUSD_per_MW_yr": 45.84,
+    "derived_energy_kUSD_per_MWh_yr": 23.22,
+    "site_kUSD_yr": 5.0,
+    "source": "NREL, Cost Projections for Utility-Scale Battery Storage: 2025 Update (2024 base year), power/energy split",
+    "fom_source": "NREL ATB 2024 utility-scale battery, 4-hour FOM range, midpoint",
+    "lifetime_source": "NREL ATB 2024",
+    "assumptions": "discount rate, FOM midpoint, site cost and correction availability payment are assumptions"
+  },
+  "planning_coefficients": {
+    "currency_year": 2024,
+    "bess_power_kUSD_per_MW_yr": 60.0,
+    "bess_energy_kUSD_per_MWh_yr": 25.0,
+    "bess_site_kUSD_yr": 5.0,
+    "curt_kUSD_per_MW_yr": 8.0,
+    "v2g_kUSD_per_MW_yr": 15.0
+  },
+  "sourced_coefficients": {
+    "bess_power_kUSD_per_MW_yr": 45.83933099063889,
+    "bess_energy_kUSD_per_MWh_yr": 23.218491313827883,
+    "bess_site_kUSD_yr": 5.0
+  },
+  "provisional": {
+    "tau_crit_min": 15,
+    "sweep": [
+      {
+        "lat_min": 0,
+        "cost": 15.9955,
+        "P": 0,
+        "E": 0,
+        "C": 1.999,
+        "sites": 0
+      },
+      {
+        "lat_min": 5,
+        "cost": 170.6268,
+        "P": 2.156,
+        "E": 0.21,
+        "C": 1.999,
+        "sites": 4
+      },
+      {
+        "lat_min": 10,
+        "cost": 175.8809,
+        "P": 2.156,
+        "E": 0.42,
+        "C": 1.999,
+        "sites": 4
+      },
+      {
+        "lat_min": 15,
+        "cost": 180.2883,
+        "P": 2.156,
+        "E": 0.989,
+        "C": 0.772,
+        "sites": 4
+      },
+      {
+        "lat_min": 20,
+        "cost": 181.5947,
+        "P": 2.156,
+        "E": 1.289,
+        "C": 0,
+        "sites": 4
+      },
+      {
+        "lat_min": 25,
+        "cost": 181.5947,
+        "P": 2.156,
+        "E": 1.289,
+        "C": 0,
+        "sites": 4
+      }
+    ]
+  },
+  "sourced_NREL_CRF": {
+    "tau_crit_min": 15,
+    "sweep": [
+      {
+        "lat_min": 0,
+        "cost": 15.9955,
+        "P": 0,
+        "E": 0,
+        "C": 1.999,
+        "sites": 0
+      },
+      {
+        "lat_min": 5,
+        "cost": 139.7179,
+        "P": 2.156,
+        "E": 0.21,
+        "C": 1.999,
+        "sites": 4
+      },
+      {
+        "lat_min": 10,
+        "cost": 144.5976,
+        "P": 2.156,
+        "E": 0.42,
+        "C": 1.999,
+        "sites": 4
+      },
+      {
+        "lat_min": 15,
+        "cost": 147.9914,
+        "P": 2.156,
+        "E": 0.989,
+        "C": 0.772,
+        "sites": 4
+      },
+      {
+        "lat_min": 20,
+        "cost": 148.7644,
+        "P": 2.156,
+        "E": 1.289,
+        "C": 0,
+        "sites": 4
+      },
+      {
+        "lat_min": 25,
+        "cost": 148.7644,
+        "P": 2.156,
+        "E": 1.289,
+        "C": 0,
+        "sites": 4
+      }
+    ]
+  },
+  "sourced_cost_sensitivity": {
+    "curt_x0.5": {
+      "tau_crit_min": 25,
+      "sweep": [
+        {
+          "lat_min": 0,
+          "cost": 7.9978,
+          "P": 0,
+          "E": 0,
+          "C": 1.999,
+          "sites": 0
+        },
+        {
+          "lat_min": 5,
+          "cost": 131.7201,
+          "P": 2.156,
+          "E": 0.21,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 10,
+          "cost": 136.5998,
+          "P": 2.156,
+          "E": 0.42,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 15,
+          "cost": 141.4795,
+          "P": 2.156,
+          "E": 0.631,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 20,
+          "cost": 146.3592,
+          "P": 2.156,
+          "E": 0.841,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 25,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        }
+      ]
+    },
+    "curt_x2": {
+      "tau_crit_min": 5,
+      "sweep": [
+        {
+          "lat_min": 0,
+          "cost": 31.9911,
+          "P": 0,
+          "E": 0,
+          "C": 1.999,
+          "sites": 0
+        },
+        {
+          "lat_min": 5,
+          "cost": 148.5159,
+          "P": 2.156,
+          "E": 1.164,
+          "C": 0.166,
+          "sites": 4
+        },
+        {
+          "lat_min": 10,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 15,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 20,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 25,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        }
+      ]
+    },
+    "curt_x4": {
+      "tau_crit_min": 5,
+      "sweep": [
+        {
+          "lat_min": 0,
+          "cost": 63.9821,
+          "P": 0,
+          "E": 0,
+          "C": 1.999,
+          "sites": 0
+        },
+        {
+          "lat_min": 5,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 10,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 15,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 20,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 25,
+          "cost": 148.7644,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        }
+      ]
+    },
+    "bess_x0.5": {
+      "tau_crit_min": 5,
+      "sweep": [
+        {
+          "lat_min": 0,
+          "cost": 15.9955,
+          "P": 0,
+          "E": 0,
+          "C": 1.999,
+          "sites": 0
+        },
+        {
+          "lat_min": 5,
+          "cost": 84.258,
+          "P": 2.156,
+          "E": 1.164,
+          "C": 0.166,
+          "sites": 4
+        },
+        {
+          "lat_min": 10,
+          "cost": 84.3822,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 15,
+          "cost": 84.3822,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 20,
+          "cost": 84.3822,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        },
+        {
+          "lat_min": 25,
+          "cost": 84.3822,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        }
+      ]
+    },
+    "bess_x2": {
+      "tau_crit_min": 25,
+      "sweep": [
+        {
+          "lat_min": 0,
+          "cost": 15.9955,
+          "P": 0,
+          "E": 0,
+          "C": 1.999,
+          "sites": 0
+        },
+        {
+          "lat_min": 5,
+          "cost": 243.4403,
+          "P": 2.156,
+          "E": 0.21,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 10,
+          "cost": 253.1997,
+          "P": 2.156,
+          "E": 0.42,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 15,
+          "cost": 262.9591,
+          "P": 2.156,
+          "E": 0.631,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 20,
+          "cost": 272.7185,
+          "P": 2.156,
+          "E": 0.841,
+          "C": 1.999,
+          "sites": 4
+        },
+        {
+          "lat_min": 25,
+          "cost": 277.5289,
+          "P": 2.156,
+          "E": 1.289,
+          "C": 0,
+          "sites": 4
+        }
+      ]
+    }
+  },
+  "first_stage_identical_planning_vs_sourced": true,
+  "distinct_positive_power_values_all_cases": [
+    2.156
+  ],
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_surfaces_resumable.py",
+    "generator_sha256": "635ccedf26614306",
+    "source_signature": {
+      "src/run_surfaces_resumable.py": "635ccedf26614306",
+      "src/resumable.py": "5d01d061e01b9b02",
+      "src/robust_planner_v3.py": "c8b4934171977d92",
+      "src/recovery_certificate.py": "878cce849c8ad81a",
+      "src/scenario.py": "d1497e1825b55830",
+      "src/network_loader.py": "ae04006c5b46e37f",
+      "src/ac_powerflow.py": "f08febbd0de2ac0d",
+      "src/ac_certify_v3.py": "a3353726c1083483",
+      "src/build_scenario.py": "8ec8f93c55f02c79",
+      "config/config.yml": "241e0634647110b5",
+      "config/cost_model.yml": "3f77894c7d008789"
+    },
+    "execution": {
+      "mode": "resumable checkpointed",
+      "tasks": 42,
+      "invocations": 1
+    },
+    "generated_at": "2026-09-23T16:11:45.827658+00:00"
+  }
+}

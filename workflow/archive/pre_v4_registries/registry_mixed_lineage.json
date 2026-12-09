@@ -1,0 +1,371 @@
+{
+  "_meta": {
+    "convention": "rho in [0,1] = fraction of (P_cap-P_ev0) manipulation intensity; Gamma = cardinality budget (max simultaneously-compromised clusters); rho^CP = largest rho sustainable against worst attack in budget.",
+    "voltage_limit_pu": 0.9,
+    "substation_setpoint_pu": 1.05,
+    "diversity_factor": 0.2,
+    "Vmin_denominator": "per-unit on 12.66 kV base",
+    "cost_unit": "k$/yr annualized",
+    "solver": "CBC via PuLP 3.3.2",
+    "network_model": "LinDistFlow (planning) + BFS AC (certification)",
+    "solver_method": "exact scenario-expanded robust MILP (6 attack scenarios for Gamma=2, J=4)",
+    "bess_model": "temporal: T=6 x 5min, SoC dynamics, eta=0.95, terminal reserve 0.20",
+    "branch_limits": "per-branch apparent-power = base-peak |S| x 1.6 (derived, config-driven)",
+    "planner": "robust_planner_v3.py (genuine recovery, lexicographic, arch A/B, readiness, config bounds)"
+  },
+  "regression_anchors": {
+    "A1_ieee33_base_loss_MW": {
+      "value": 0.2027,
+      "label": "P",
+      "source": "ac_powerflow base case",
+      "canonical": "Baran-Wu 1989 = 0.2027 MATCH"
+    },
+    "A2_ieee69_base_loss_MW": {
+      "value": 0.225,
+      "label": "P",
+      "source": "ac_powerflow base case"
+    },
+    "A3_ieee33_total_load_MW": {
+      "value": 3.715,
+      "label": "P",
+      "source": "network_loader",
+      "canonical": "3.715 MATCH"
+    },
+    "A4_ieee69_total_load_MW": {
+      "value": 3.8021,
+      "label": "P",
+      "source": "network_loader"
+    },
+    "A5_ieee33_intended_Vmin": {
+      "value": 0.95,
+      "label": "P",
+      "source": "derive_buildout AC"
+    },
+    "A6_ieee33_lindistflow_Vmin": {
+      "value": 0.9536,
+      "label": "R",
+      "source": "recourse LP rho=0",
+      "note": "relaxation gap vs AC = 0.36%"
+    }
+  },
+  "primary_results": {
+    "ieee33_rhoCP_D0_G1": {
+      "value": 1.0,
+      "label": "P"
+    },
+    "ieee33_rhoCP_D0_G2": {
+      "value": 0.82,
+      "label": "P",
+      "note": "core: 2-cluster attack breaks feeder above 82% intensity"
+    },
+    "ieee69_rhoCP_D0_G1": {
+      "value": 1.0,
+      "label": "P"
+    },
+    "ieee69_rhoCP_D0_G2": {
+      "value": 0.711,
+      "label": "P",
+      "note": "69-bus more vulnerable than 33-bus"
+    },
+    "ieee33_frontier_kUSD": {
+      "0.80": 0.0,
+      "0.85": 2.19,
+      "0.90": 2.19,
+      "0.95": 4.38,
+      "1.00": 4.38,
+      "label": "P"
+    },
+    "ieee69_frontier_kUSD": {
+      "0.80": 1.55,
+      "0.85": 3.1,
+      "0.90": 3.1,
+      "0.95": 4.64,
+      "1.00": 4.64,
+      "label": "P"
+    },
+    "single_cluster_margin": {
+      "value": 1.0,
+      "label": "P",
+      "note": "all clusters rho_j=1.0: vulnerability is emergent at Gamma>=2, not single-cluster"
+    },
+    "ieee33_optimized_frontier_kUSD": {
+      "0.70": 7.856,
+      "0.80": 10.05,
+      "0.90": 12.243,
+      "1.00": 14.437,
+      "label": "P",
+      "note": "TRUE scenario-expanded robust MILP (replaces catalog frontier)"
+    },
+    "ieee69_optimized_frontier_kUSD": {
+      "0.70": 4.985,
+      "1.00": 8.164,
+      "label": "P"
+    },
+    "ieee33_delay_BESS_energy_MWh": {
+      "0min": 0.0,
+      "5min": 0.187,
+      "10min": 0.374,
+      "15min": 0.561,
+      "label": "P",
+      "note": "BESS energy scales LINEARLY with curtailment delay; power constant 1.918 MW"
+    },
+    "ac_certified_defended_Vmin": {
+      "ieee33": 0.9323,
+      "ieee69": 0.9156,
+      "label": "P",
+      "note": "defended plan AC-certified >= 0.90; classification consistent with LinDistFlow"
+    },
+    "ac_no_defense_worst_Vmin": {
+      "ieee33": 0.8741,
+      "ieee69": 0.8911,
+      "label": "P"
+    },
+    "v3_latency_energy_MWh_fine": {
+      "0min": 0.0,
+      "5min": 0.215,
+      "10min": 0.431,
+      "12.5min": 0.538,
+      "15min": 1.0,
+      "20min": 1.341,
+      "label": "P",
+      "note": "genuine-recovery model; tau_crit~15min = curtailment abandonment; EMAX not binding"
+    },
+    "v3_readiness_energy_MWh": {
+      "survival_0.20": 0.431,
+      "ready_0.80": 1.464,
+      "label": "P",
+      "note": "post-event readiness triples BESS energy (recovery-limited regime)"
+    },
+    "v3_AC_hard_violations": {
+      "ieee33": 0,
+      "ieee69": 0,
+      "label": "P",
+      "note": "genuine cert incl p_ch, hard branch/substation-S; 0.97 plan margin; tol 1e-3"
+    },
+    "v3_arch_A_vs_B": {
+      "result": "identical for tail-cluster attacks",
+      "label": "P"
+    },
+    "tau_crit_cost_conditioned": {
+      "base": 15,
+      "curt_x0.5": 25,
+      "curt_x2": 5,
+      "curt_x4": 5,
+      "bess_x0.5": 5,
+      "bess_x2": 25,
+      "unit": "min",
+      "label": "P",
+      "note": "tau_crit is ECONOMIC (5-25 min), NOT a physical constant"
+    },
+    "physical_invariants": {
+      "BESS_power": "instantaneous support, ~const in latency",
+      "saturation_energy_MWh": 1.341,
+      "label": "P",
+      "note": "saturation energy cost-INVARIANT across all 6 cost cases = physical"
+    },
+    "readiness_surface_E_MWh": {
+      "s0.2": [
+        0,
+        0.215,
+        0.431,
+        1.0,
+        1.341,
+        1.341
+      ],
+      "s0.5": [
+        0,
+        0.215,
+        0.455,
+        0.983,
+        1.377,
+        2.158
+      ],
+      "s0.8": [
+        0,
+        0.215,
+        1.464,
+        3.139,
+        4.701,
+        6.368
+      ],
+      "lat_min": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "label": "P",
+      "note": "readiness DOMINATES energy: s0.8 reaches 6.37 vs 1.34 MWh at s0.2"
+    },
+    "value_of_latency_kUSD_yr_min": {
+      "0-5": 31.6,
+      "5-10": 1.08,
+      "10-15": 0.91,
+      "15-20": 0.374,
+      "20-25": 0.0,
+      "label": "P"
+    },
+    "oos_defense_insufficiency": {
+      "Gamma3_vs_plan2": "infeasible",
+      "lat15_vs_plan10": "infeasible",
+      "load+15pct": "infeasible",
+      "label": "P",
+      "note": "plan robust only within design envelope; fails predictably outside"
+    },
+    "scalability": {
+      "IEEE33_G2": "11 attacks 17k vars 54k constr 2.7s",
+      "IEEE69_G3": "15 attacks 43k vars 145k constr 15.9s",
+      "label": "P",
+      "note": "exact expansion tractable J=4 Gamma<=3; J>=6 would need decomposition"
+    },
+    "crossfeeder_mechanism": {
+      "IEEE33_power_MW": 2.21,
+      "IEEE69_power_MW": 1.235,
+      "IEEE33_readiness_amplif": "6.37/1.34=4.7x",
+      "IEEE69_readiness_amplif": "4.34/0.775=5.6x",
+      "label": "P",
+      "note": "latency-readiness mechanism reproduces on BOTH feeders (power const, energy latency+readiness driven, readiness dominates); quantitatively topology-dependent"
+    },
+    "distributed_necessity": {
+      "result": "all candidate sites always selected; restricting to <n sites INFEASIBLE even at 100x site cost",
+      "label": "P",
+      "note": "PHYSICAL necessity not cost artifact: each attackable cluster needs co-located BESS to survive uncontrollable gap"
+    },
+    "ac_margin_calibrated": {
+      "0.95": 0,
+      "0.97": 0,
+      "0.99": 0,
+      "1.00": 8,
+      "metric": "hard AC violations",
+      "label": "P",
+      "note": "0.99 = tightest zero-violation margin (calibrated); 1.00 leaks 0.36% branch overload"
+    },
+    "gate5_distributed_necessity_PROVEN": {
+      "label": "P",
+      "test1_centralized_huge_PE": "INFEASIBLE both feeders (33: bus1; 69: bus2), realistic thermal+Vmax, PMAX=50MW EMAX=200MWh",
+      "test2_mechanism": "thermal-ONLY 10x relax -> still INFEASIBLE; Vmax-ONLY relax (1.5-10.0) -> still INFEASIBLE; BOTH together -> FEASIBLE",
+      "test3_choice": "S4 (distributed+upstream both offered, unrestricted sites, standard limits): optimizer selects ONLY distributed [17,21,24,32], cost 175.88 = identical to S1-only 175.9, upstream unused",
+      "mechanism_explanation": "LinDistFlow topology: injection at bus j only changes branch flow on the branch FEEDING j (raises V_j), never the flow on branches from j to its children. A remote/upstream injection cannot alter the P,Q on the specific downstream branches serving a disturbed cluster - it can only provide a bounded additive voltage uplift capped by Vmax. Correcting a local malicious-load voltage drop requires injection at or downstream of the branch serving that cluster.",
+      "conclusion": "Distributed BESS placement is a PHYSICAL necessity under realistic branch thermal ratings and ANSI voltage limits - NOT a PMAX/EMAX artifact, NOT a cost artifact (100x site cost tested round 6), NOT a candidate-set artifact (upstream offered and rejected)."
+    },
+    "gate3_branch_rating_robustness": {
+      "label": "P",
+      "R1_alpha_sweep": {
+        "1.2": {
+          "P_MW": 2.889,
+          "E_lat10_MWh": 0.609,
+          "E_lat25_ready0.2": 2.023,
+          "E_lat25_ready0.8": 11.624
+        },
+        "1.6_base": {
+          "P_MW": 2.157,
+          "E_lat10_MWh": 0.42,
+          "E_lat25_ready0.2": 1.289,
+          "E_lat25_ready0.8": 6.026
+        },
+        "2.0": {
+          "P_MW": 1.518,
+          "E_lat10_MWh": 0.296,
+          "E_lat25_ready0.2": 0.888,
+          "E_lat25_ready0.8": 2.836
+        }
+      },
+      "R2_floor": {
+        "0.3": "E(0.2,lat10)=0.42 (matches base, floor non-binding)",
+        "0.5": "E(0.2,lat10)=0.376"
+      },
+      "R3_discrete_classes": {
+        "classes_MVA": [
+          0.5,
+          1,
+          2,
+          4,
+          8
+        ],
+        "E_lat10": 0.283,
+        "E_lat25_ready0.8": 3.135
+      },
+      "ac_hard_violations": 0,
+      "conclusion_QUALITATIVE_survives": "power near-constant per alpha, energy latency-driven, readiness dominates (3.2x-6.6x) at EVERY tested rating rule (R1/R2/R3), zero AC violations throughout",
+      "conclusion_QUANTITATIVE_is_rating_dependent": "absolute MW/MWh values are NOT universal - P ranges 1.52-2.89 MW and E ranges scale ~4x across alpha in [1.2,2.0]. Headline numbers (1.341 MWh etc.) are specific to alpha=1.6 (config default) and must be reported as such, not as physical constants."
+    }
+  },
+  "diagnostic_results": {
+    "ac_allcluster_cap_Vmin_ieee33": {
+      "value": 0.87,
+      "label": "R"
+    },
+    "ac_allcluster_cap_Vmin_ieee69": {
+      "value": 0.8878,
+      "label": "R"
+    },
+    "ac_worst2_Vmin_ieee69": {
+      "value": 0.8912,
+      "label": "R"
+    }
+  },
+  "deleted": {
+    "OLD_P_ev0_ieee33_high": {
+      "value": "0.30/0.45",
+      "label": "D",
+      "reason": "hand-picked, intended-infeasible (Vmin 0.8725); replaced by derived build-out"
+    },
+    "OLD_diversity_0.35": {
+      "value": 0.35,
+      "label": "D",
+      "reason": "too conservative; full-nameplate attack needs 0.20"
+    },
+    "OLD_Vmin_limit_0.95": {
+      "value": 0.95,
+      "label": "D",
+      "reason": "base feeder Vmin 0.9131 < 0.95; replaced by ANSI 0.90"
+    },
+    "catalog_frontier_ieee33": {
+      "value": "4.38 @1.0",
+      "label": "D",
+      "reason": "catalog screening, not optimization; replaced by TRUE MILP frontier (14.437 @1.0)"
+    },
+    "false_CCG_claim": {
+      "value": "planning_model.py docstring",
+      "label": "D",
+      "reason": "was mislabeled CCG; is fixed-plan assessment. True optimizer=robust_planner.py"
+    },
+    "diversity_0.35_stale": {
+      "value": 0.35,
+      "label": "D",
+      "reason": "stale in derive_buildout; locked 0.20 in config.yml, provenance-tested"
+    },
+    "v2_backlog_noop": {
+      "value": "dbk recursion",
+      "label": "D",
+      "reason": "v2 backlog could not decrease (recovery no-op); fixed in v3 with p_rec catch-up"
+    },
+    "v2_AC_omitted_pch": {
+      "value": "Pinj+=pdis only",
+      "label": "D",
+      "reason": "v2 AC omitted BESS charging; v3 uses pdis-pch"
+    },
+    "v3_0.982_coarse": {
+      "value": 0.982,
+      "label": "D",
+      "reason": "superseded by fine-sweep 1.000 MWh at 15min (2.5-min resolution)"
+    },
+    "location_specific_siting_claim": {
+      "value": "optimal siting / location-specific",
+      "label": "D",
+      "reason": "FAILED invalidation: every candidate always selected (physical necessity, not optimization). Reframed as distributed-necessity finding."
+    },
+    "ac_margin_0.97_unexplained": {
+      "value": 0.97,
+      "label": "D",
+      "reason": "replaced by calibrated 0.99 (tightest zero-violation)"
+    },
+    "gate5_safe_fallback_language_upgraded": {
+      "value": "under the tested candidate set (weak)",
+      "label": "D",
+      "reason": "superseded by proven mechanism - claim upgraded from weak fallback (A) to strong proven necessity (with explicit topological mechanism), not weakened"
+    }
+  }
+}

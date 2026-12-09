@@ -1,0 +1,11 @@
+# Version ranges for the repository tooling and the canonical workflow.
+# The exact environment used to validate release v1.0.0 is environment/requirements-lock.txt.
+# PuLP is pinned: it bundles the CBC 2.10.3 binary used for every canonical solve.
+numpy>=1.24
+scipy>=1.10
+pulp==3.3.2
+pyyaml>=6.0
+matplotlib>=3.8
+openpyxl>=3.1
+pytest>=8.0
+highspy>=1.7

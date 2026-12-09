@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "pytest_exit_code": 0,
+  "tests_run": 33,
+  "failed": 0,
+  "deselected": [
+    "tests/test_docs_and_discovery.py::test"
+  ],
+  "known_discrepancy_D1": {
+    "ok": true,
+    "detail": "fails exactly as registered (FREEZE.md wording only)"
+  },
+  "seconds": 525.8,
+  "python": "3.12.3"
+}

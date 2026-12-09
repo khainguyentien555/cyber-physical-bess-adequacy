@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "fig1_framework": {
+    "ok": true,
+    "exit_code": 0,
+    "outputs": [
+      "fig1_framework.pdf",
+      "fig1_framework.png",
+      "fig1_framework.svg"
+    ]
+  },
+  "fig2_spatial": {
+    "ok": true,
+    "exit_code": 0,
+    "outputs": [
+      "fig2_spatial.pdf",
+      "fig2_spatial.png",
+      "fig2_spatial.svg"
+    ]
+  },
+  "fig3_latency": {
+    "ok": true,
+    "exit_code": 0,
+    "outputs": [
+      "fig3_latency.pdf",
+      "fig3_latency.png",
+      "fig3_latency.svg"
+    ]
+  },
+  "fig4_recovery": {
+    "ok": true,
+    "exit_code": 0,
+    "outputs": [
+      "fig4_recovery.pdf",
+      "fig4_recovery.png",
+      "fig4_recovery.svg"
+    ]
+  },
+  "fig5_mechanism": {
+    "ok": true,
+    "exit_code": 0,
+    "outputs": [
+      "fig5_mechanism.pdf",
+      "fig5_mechanism.png",
+      "fig5_mechanism.svg"
+    ]
+  },
+  "companion_workbook": {
+    "ok": true,
+    "detail": "14 sheets, 1355 cells identical"
+  }
+}

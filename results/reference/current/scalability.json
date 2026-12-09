@@ -1,0 +1,100 @@
+{
+  "rows": [
+    {
+      "feeder": "IEEE33",
+      "Gamma": 1,
+      "n_attacks": 5,
+      "continuous_vars": 7792,
+      "binary_vars": 4,
+      "constrs": 24524,
+      "pass1_solve_s": 1.1,
+      "status": "Optimal",
+      "objective": 175.880875105
+    },
+    {
+      "feeder": "IEEE33",
+      "Gamma": 2,
+      "n_attacks": 11,
+      "continuous_vars": 17128,
+      "binary_vars": 4,
+      "constrs": 53924,
+      "pass1_solve_s": 2.1,
+      "status": "Optimal",
+      "objective": 175.880875105
+    },
+    {
+      "feeder": "IEEE33",
+      "Gamma": 3,
+      "n_attacks": 15,
+      "continuous_vars": 23352,
+      "binary_vars": 4,
+      "constrs": 73516,
+      "pass1_solve_s": 3.4,
+      "status": "Optimal",
+      "objective": 175.880875105
+    },
+    {
+      "feeder": "IEEE69",
+      "Gamma": 1,
+      "n_attacks": 5,
+      "continuous_vars": 14272,
+      "binary_vars": 4,
+      "constrs": 48284,
+      "pass1_solve_s": 1.7,
+      "status": "Optimal",
+      "objective": 102.5367131
+    },
+    {
+      "feeder": "IEEE69",
+      "Gamma": 2,
+      "n_attacks": 11,
+      "continuous_vars": 31384,
+      "binary_vars": 4,
+      "constrs": 106196,
+      "pass1_solve_s": 5.2,
+      "status": "Optimal",
+      "objective": 102.5367131
+    },
+    {
+      "feeder": "IEEE69",
+      "Gamma": 3,
+      "n_attacks": 15,
+      "continuous_vars": 42792,
+      "binary_vars": 4,
+      "constrs": 144796,
+      "pass1_solve_s": 9.9,
+      "status": "Optimal",
+      "objective": 102.5367131
+    }
+  ],
+  "machine": {
+    "python": "3.12.3",
+    "processor": "x86_64",
+    "note": "single CPU container; times indicative only"
+  },
+  "_provenance": {
+    "config_sha256": "d0d753c072df884e",
+    "planner_sha256": "c8b4934171977d92",
+    "generator_script": "src/run_scalability_resumable.py",
+    "generator_sha256": "e88ac6e0f9d378c0",
+    "source_signature": {
+      "src/run_scalability_resumable.py": "e88ac6e0f9d378c0",
+      "src/resumable.py": "5d01d061e01b9b02",
+      "src/robust_planner_v3.py": "c8b4934171977d92",
+      "src/recovery_certificate.py": "878cce849c8ad81a",
+      "src/scenario.py": "d1497e1825b55830",
+      "src/network_loader.py": "ae04006c5b46e37f",
+      "src/ac_powerflow.py": "f08febbd0de2ac0d",
+      "src/ac_certify_v3.py": "a3353726c1083483",
+      "src/build_scenario.py": "8ec8f93c55f02c79",
+      "config/config.yml": "241e0634647110b5",
+      "config/cost_model.yml": "3f77894c7d008789"
+    },
+    "execution": {
+      "mode": "resumable checkpointed",
+      "tasks": 6,
+      "invocations": 1
+    },
+    "generated_at": "2026-09-24T01:52:29.595839+00:00"
+  }
+}

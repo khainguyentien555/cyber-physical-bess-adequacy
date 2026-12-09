@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "atol": 1e-06,
+  "rtol": 1e-06,
+  "artifacts": {
+    "ac_certification_full.json": {
+      "status": "MATCH",
+      "numbers_compared": 260,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "ac_single_site_audit_v2.json": {
+      "status": "MATCH",
+      "numbers_compared": 1311,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "boundary_cap_audit.json": {
+      "status": "MATCH",
+      "numbers_compared": 140,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "cost_model_sourced.json": {
+      "status": "MATCH",
+      "numbers_compared": 279,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "cost_surface_vol.json": {
+      "status": "MATCH",
+      "numbers_compared": 352,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "crossfeeder_surface.json": {
+      "status": "MATCH",
+      "numbers_compared": 217,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "eic_supplementary.json": {
+      "status": "MATCH",
+      "numbers_compared": 244,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "global_mechanism_ablation.json": {
+      "status": "MATCH",
+      "numbers_compared": 22,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "global_recovery_sweep.json": {
+      "status": "MATCH_REGISTERED (D9)",
+      "numbers_compared": 26,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "independent_replay.json": {
+      "status": "MATCH",
+      "numbers_compared": 37,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "lambda_curve_IEEE33.json": {
+      "status": "MATCH",
+      "numbers_compared": 19,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "lambda_curve_IEEE69.json": {
+      "status": "MATCH",
+      "numbers_compared": 19,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "optimal_face_analysis.json": {
+      "status": "MATCH",
+      "numbers_compared": 43,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "rating_law_IEEE33.json": {
+      "status": "MATCH_REGISTERED (D10)",
+      "numbers_compared": 111,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "rating_law_IEEE69.json": {
+      "status": "MATCH_REGISTERED (D10)",
+      "numbers_compared": 56,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "recovery_certificate.json": {
+      "status": "MATCH",
+      "numbers_compared": 195,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "registry_v4.json": {
+      "status": "MATCH_REGISTERED (D9, D10)",
+      "numbers_compared": 4071,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "scalability.json": {
+      "status": "MATCH",
+      "numbers_compared": 37,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "slack_criterion_IEEE33.json": {
+      "status": "MATCH",
+      "numbers_compared": 233,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "slack_criterion_IEEE69.json": {
+      "status": "MATCH",
+      "numbers_compared": 328,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    },
+    "trec_ready_matrix.json": {
+      "status": "MATCH",
+      "numbers_compared": 130,
+      "max_abs_difference": 0.0,
+      "n_differences": 0,
+      "first_differences": []
+    }
+  }
+}

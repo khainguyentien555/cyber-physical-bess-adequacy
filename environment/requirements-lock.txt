@@ -1,0 +1,23 @@
+# Exact environment used to validate release v1.0.0 (Python 3.12.3, Linux x86_64).
+# Install with:  python -m pip install -r environment/requirements-lock.txt
+contourpy==1.4.0
+cycler==0.12.1
+et-xmlfile==2.0.0
+fonttools==4.69.1
+highspy==1.16.1
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+openpyxl==3.1.5
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+pulp==3.3.2
+pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+python-dateutil==4.0.0
+pyyaml==6.0.4
+scipy==1.18.1
+tzdata==2026.6
