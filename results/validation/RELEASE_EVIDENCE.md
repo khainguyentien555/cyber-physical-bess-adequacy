@@ -59,8 +59,13 @@ Logs: [`rc2_py312_full.log`](release-v1.0.0/rc2_py312_full.log),
 The release archive itself (V9) is built after this file is written and therefore cannot record its own
 hash; its SHA-256 is published next to the archive and in the release notes.
 
+## Remote CI
+
+GitHub Actions run #1 ("Computational validation", commit `a8712eb`, 11 min 21 s): **all 6 jobs passed** —
+Ubuntu 24.04 with Python 3.12 (lock, full: checks, authors' suite, figures), 3.11 and 3.13 (ranges);
+Windows with Python 3.12 (lock); the informational Windows run of the authors' suite; and the CFF schema check.
+
 ## Not assessed
 
-* Windows and macOS: assessed only by GitHub Actions after the first push (the Windows run of the authors'
-  suite is informational; see `docs/KNOWN_LIMITATIONS.md`, A1).
+* macOS.
 * Independent third-party reproduction.

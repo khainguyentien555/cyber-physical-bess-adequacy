@@ -12,7 +12,8 @@ the manuscript is silent; these are labelled as such.
    numerical difference on Linux x86_64 (structural differences D9 and D10 aside). Bit-identical results
    on other operating systems or CPUs are not guaranteed. One canonical test (`test_generator_reproduces_artifact`) compares a hash of the
    reference plan rounded to 10⁻¹⁰, which is sensitive to such differences; the Windows run of the
-   canonical suite is therefore an informational CI job.
+   canonical suite is therefore an informational CI job. In the first GitHub Actions run (run #1,
+   commit `a8712eb`) it passed on `windows-latest` with Python 3.12; macOS has not been tested.
 2. **Wall-clock statements.** "Every instance solves within 9.9 s" (`scalability.json`) and the
    per-artifact timings depend on hardware; they are checked only against the frozen artifact.
 3. **Full regeneration is long.** Regenerating every artifact took about 2 h of computation on two
@@ -30,8 +31,8 @@ the manuscript is silent; these are labelled as such.
    the optimal objective is not specific to CBC; it does not test uniqueness of the first stage, nor the
    certificate LPs, nor the AC computations.
 7. **Single maintainer environment.** The release was validated on one Linux machine (Python 3.11,
-   3.12 and 3.13); GitHub Actions adds Windows after the first push. It has not yet been replicated by an
-   independent person.
+   3.12 and 3.13) and in GitHub Actions (Ubuntu with Python 3.11–3.13, Windows with Python 3.12). It has
+   not yet been replicated by an independent person.
 
 ## B. Study (for readers of the code)
 

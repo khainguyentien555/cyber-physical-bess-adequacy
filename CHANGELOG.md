@@ -26,4 +26,9 @@ Initial archival release, prepared while the article is under review at IEEE Tra
   Actions validation workflow and a manual checksum-maintenance workflow.
 
 ### Validation
-- See `results/validation/RELEASE_EVIDENCE.md`.
+- See `results/validation/RELEASE_EVIDENCE.md`. GitHub Actions run #1: 6/6 jobs passed, including the
+  authors' regression suite on Windows.
+
+### Changed after the first push (no change to code, data or results)
+- `.gitattributes`: exported MPS files marked `linguist-generated` so that GitHub reports the repository
+  language correctly; CI result recorded in the documentation; file inventory regenerated.

@@ -48,7 +48,7 @@ See `results/validation/RELEASE_EVIDENCE.md` for the full record of the release 
 
 | Check | Result |
 |---|---|
-| GitHub Actions remote run | **[confirm the run on the tagged commit before publishing]** |
+| GitHub Actions remote run | run #1 on `a8712eb`: 6/6 jobs passed, including the authors' suite on Windows **[re-confirm on the tagged commit before publishing]** |
 
 ### Computational environment
 

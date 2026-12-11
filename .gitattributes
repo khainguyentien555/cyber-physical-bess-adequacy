@@ -16,8 +16,9 @@
 VERSION text eol=lf
 
 # Binary or byte-exact research artifacts: never normalise, never diff as text.
-# The exported MILPs are large; they are stored byte-exact so their checksums hold.
-*.mps   binary
+# The exported MILPs are large; they are stored byte-exact so their checksums hold, and are
+# marked as generated so that they do not dominate GitHub's language statistics.
+*.mps   binary linguist-generated
 *.svg   binary
 *.png   binary
 *.jpg   binary
